@@ -1,0 +1,81 @@
+{
+  "hrna": {
+    "key": "hrna",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/hTSC_RNA_RPKM.txt.gz",
+    "access": "2026-12-16T14:00:11.885804+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/hTSC_RNA_RPKM.txt.gz",
+    "bytes": 2304904,
+    "sha256": "2cb33a1d48c556748bbc96ec39caff70da7b20099e2b336e4aeb0028441ff149",
+    "matches_initial_snapshot": true
+  },
+  "mrna": {
+    "key": "mrna",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/mTSC_RNA_RPKM.txt.gz",
+    "access": "2026-12-16T14:00:12.881482+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/mTSC_RNA_RPKM.txt.gz",
+    "bytes": 1272485,
+    "sha256": "b2acf15bb8927f72643796faa8598a85b720db4fa905636393b0e08bac234799",
+    "matches_initial_snapshot": true
+  },
+  "orth": {
+    "key": "orth",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/orthologous_genes.txt.gz",
+    "access": "2026-12-16T14:00:13.121919+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/orthologous_genes.txt.gz",
+    "bytes": 2101530,
+    "sha256": "ac42af90259d8ee4e4f28d2c42d7386b71bab5251670081fb8e6a1b79ca1689a",
+    "matches_initial_snapshot": true
+  },
+  "human": {
+    "key": "human",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Annotations/H3K27ac_TEs.bed",
+    "access": "2026-12-16T14:00:13.394197+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Annotations/H3K27ac_TEs.bed",
+    "bytes": 53626,
+    "sha256": "5c17b9da945446b20dffd1a057b891bc752e03c62645941b4732e11e5407080b",
+    "matches_initial_snapshot": true
+  },
+  "mouse": {
+    "key": "mouse",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/mTSC_H3K27ac_TEs.bed",
+    "access": "2026-12-16T14:00:13.537687+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/mTSC_H3K27ac_TEs.bed",
+    "bytes": 23762,
+    "sha256": "7c928768131fd2c7f9ae317b8a1924307e155fcdf524b7e3b11152a08bd2696b",
+    "matches_initial_snapshot": true
+  },
+  "hsizes": {
+    "key": "hsizes",
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.chrom.sizes",
+    "access": "2026-12-16T14:00:15.754606+00:00",
+    "attempts": [
+      "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+      "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+      "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+    ],
+    "status": "failed",
+    "reason": "hsizes unavailable after retries"
+  },
+  "msizes": {
+    "key": "msizes",
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/mm10.chrom.sizes",
+    "access": "2026-12-16T14:00:22.541508+00:00",
+    "attempts": [
+      "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+      "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+      "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+    ],
+    "status": "failed",
+    "reason": "msizes unavailable after retries"
+  }
+}

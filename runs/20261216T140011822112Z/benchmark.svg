@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="278" viewBox="0 0 830 278">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#162e4a" font-size="15">
+<text x="16" y="25" font-size="18">Shared neighborhoods · observed / expected</text>
+<text x="16" y="65">10000 bp</text>
+<rect x="300" y="49" width="383.92857142857133" height="22" fill="#287c81"/>
+<text x="753" y="65">1.452</text>
+<text x="16" y="108">25000 bp</text>
+<rect x="300" y="92" width="302.054120114527" height="22" fill="#287c81"/>
+<text x="753" y="108">1.142</text>
+<text x="16" y="151">50000 bp</text>
+<rect x="300" y="135" width="211.98510078878178" height="22" fill="#287c81"/>
+<text x="753" y="151">0.8016</text>
+<text x="16" y="194">100000 bp</text>
+<rect x="300" y="178" width="235.686826215245" height="22" fill="#287c81"/>
+<text x="753" y="194">0.8913</text>
+<path d="M564.4405976676385 36 V230" stroke="#b0462b" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="16" y="260">Dashed line = null expectation. Counts, uncertainty and model definitions are in REPORT.md.</text>
+</g></svg>
