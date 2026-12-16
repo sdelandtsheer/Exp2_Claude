@@ -1,0 +1,9 @@
+# downloaded public inputs are fetched by the program and never committed
+cache/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+# local scratch
+scratch/
+*.tmp
