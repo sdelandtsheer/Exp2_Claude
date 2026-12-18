@@ -1,0 +1,20 @@
+{
+ "rerun": {
+  "exit_code": 0,
+  "run": "audit/rerun_verified_cache/runs/20261218T113439134711Z",
+  "status": "PROVISIONAL_EXCESS",
+  "report_bytes": 8844,
+  "offline": true,
+  "decision_equal_except_time": true,
+  "files_compared": 26,
+  "files_passing": 26
+ },
+ "empty": {
+  "exit_code": 2,
+  "run": "audit/offline_empty_cache/runs/20261218T113602699144Z",
+  "status": "TECHNICAL_FAILURE",
+  "report_bytes": 4652,
+  "offline": true,
+  "report_head": "# Shared ERV-associated chromatin in human and mouse trophoblast\n\n**Run disposition \u2014 TECHNICAL_FAILURE**\n\n## Abstract\n\nNo interpretable biological comparison was completed.\nThe analysis distinguishes gene-neighborhood recurrence from independent regulatory recruitment. A proximity signal cannot establish enhancer function, the target gene or selection.\n\n## Scientific background\n\nFrost et al. iden"
+ }
+}

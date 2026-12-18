@@ -1,0 +1,72 @@
+panel	species	genome	state	fragments	scenario	tier	h_fragments	m_fragments	N	H	M	both	expected	OR	lo95	hi95	p_two	power_OR2	excess_per_1000	note	label	category	gene_pairs
+a	h	macaque	P	57586.0																			
+a	h	macaque	E	1186.0																			
+a	h	macaque	D	895.0																			
+a	h	macaque	U	23939.0																			
+a	h	marmoset	P	38932.0																			
+a	h	marmoset	E	1756.0																			
+a	h	marmoset	D	1767.0																			
+a	h	marmoset	U	41151.0																			
+a	h	mouse	P	2279.0																			
+a	h	mouse	E	322.0																			
+a	h	mouse	D	579.0																			
+a	h	mouse	U	80426.0																			
+a	h	dog	P	7601.0																			
+a	h	dog	E	2411.0																			
+a	h	dog	D	1064.0																			
+a	h	dog	U	72530.0																			
+a	m	rat	P	44162.0																			
+a	m	rat	E	4927.0																			
+a	m	rat	D	4297.0																			
+a	m	rat	U	84790.0																			
+a	m	squirrel	P	2720.0																			
+a	m	squirrel	E	1011.0																			
+a	m	squirrel	D	681.0																			
+a	m	squirrel	U	133764.0																			
+a	m	human	P	2534.0																			
+a	m	human	E	1075.0																			
+a	m	human	D	677.0																			
+a	m	human	U	133890.0																			
+a	m	dog	P	1437.0																			
+a	m	dog	E	592.0																			
+a	m	dog	D	397.0																			
+a	m	dog	U	135750.0																			
+b	h		post_split_gain	613.0	gain1																		
+b	h		pre_split_presence	8615.0	gain1																		
+b	h		unresolved	74378.0	gain1																		
+b	h		post_split_gain	237.0	gain2																		
+b	h		pre_split_presence	10484.0	gain2																		
+b	h		unresolved	72885.0	gain2																		
+b	h		post_split_gain	0.0	gain5																		
+b	h		pre_split_presence	11097.0	gain5																		
+b	h		unresolved	72509.0	gain5																		
+b	h		post_split_gain	730.0	precise_loss_costly																		
+b	h		pre_split_presence	8612.0	precise_loss_costly																		
+b	h		unresolved	74264.0	precise_loss_costly																		
+b	m		post_split_gain	793.0	gain1																		
+b	m		pre_split_presence	3128.0	gain1																		
+b	m		unresolved	134255.0	gain1																		
+b	m		post_split_gain	296.0	gain2																		
+b	m		pre_split_presence	3696.0	gain2																		
+b	m		unresolved	134184.0	gain2																		
+b	m		post_split_gain	0.0	gain5																		
+b	m		pre_split_presence	4487.0	gain5																		
+b	m		unresolved	133689.0	gain5																		
+b	m		post_split_gain	1261.0	precise_loss_costly																		
+b	m		pre_split_presence	3076.0	precise_loss_costly																		
+b	m		unresolved	133839.0	precise_loss_costly																		
+c						all eligible fragments	83606.0	138176.0	9678.0	664.0	1966.0	254.0	216.66988936103493	1.6157269316183414	1.2893164839244466	2.021981320313456	2.6223021198664338e-05	0.9999790235771052	3.857213333226391		all eligible fragments		
+c						shared-ancestry evidence removed	79253.0	132687.0	9462.0	631.0	1882.0	237.0	200.13157369941743	1.6263712452594792	1.2940708363287832	2.0410198053835127	2.5854879050754104e-05	0.9999735168163814	3.8964728704906544		shared-ancestry evidence removed		
+c						shared-ancestry evidence only	4353.0	5489.0	1833.0	48.0	129.0	7.0	6.197726161964967	1.2286460133953785	0.3865856593454583	3.5340249580410275	0.8542468273250774	0.2462433322880909	0.4376834904719224	low-information sensitivity	shared-ancestry evidence only		
+c						callable empty site in the other lineage	322.0	1075.0	45.0	1.0	5.0	0.0	0.0				1.0		0.0	low-information sensitivity	empty site in the other lineage		
+c						post-split gain, gain1	613.0	793.0	52.0	1.0	3.0	0.0	0.0				1.0		0.0	low-information sensitivity	post-split gain, gain = loss		
+c						post-split gain, gain2	237.0	296.0	9.0	0.0	0.0	0.0	0.0				1.0		0.0	low-information sensitivity	post-split gain, gain = 2 losses		
+c						post-split gain, gain5			0.0											no two-sided opportunities	post-split gain, gain = 5 losses		
+c						post-split gain, precise_loss_costly	730.0	1261.0	94.0	1.0	6.0	0.0	0.0				1.0		0.0	low-information sensitivity	post-split gain, loss = 5 gains		
+d																						"same
+ancestral
+sequence"	35.0
+d																						"separate
+gains
+supported"	0.0
+d																						unresolved	219.0

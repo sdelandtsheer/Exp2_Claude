@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/claude/exp2_claude/audit/offline_empty_cache/run_exp2.py", line 817, in attempt
+    x=task()
+  File "/home/claude/exp2_claude/audit/offline_empty_cache/run_exp2.py", line 309, in audit
+    src={k:fetch(k) for k in ORIGINAL}
+           ~~~~~^^^
+  File "/home/claude/exp2_claude/audit/offline_empty_cache/run_exp2.py", line 134, in fetch
+    raise OSError("Uncached input in offline run")
+OSError: Uncached input in offline run

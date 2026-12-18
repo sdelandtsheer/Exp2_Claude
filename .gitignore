@@ -18,3 +18,9 @@ runs/*/m_outgroup.tsv
 runs/*/h_matches.tsv
 runs/*/m_matches.tsv
 cache_ext/
+# final-audit reruns: large intermediate tables and the link to the cache
+audit/*/cache
+audit/*/runs/*/[hm]_distal_erv.tsv
+audit/*/runs/*/[hm]_outgroup.tsv
+audit/*/runs/*/[hm]_matches.tsv
+final/_*

@@ -1,0 +1,10 @@
+{
+  "H3K27ac": 15310,
+  "H3K4me1": 25543,
+  "H3K4me3": 10407,
+  "coding_genes": 20741,
+  "repeat_rows": 4670747,
+  "assigned_ERV": 185250,
+  "active": 9109,
+  "nonrepeat_peaks": 4223
+}

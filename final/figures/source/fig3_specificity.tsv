@@ -1,0 +1,72 @@
+panel	species	matched_positions	jointly_marked	same_peak_in_each_mark	median_ac_width_bp	label	est	lo	hi	pairs	draws	filled	scenario	cohort	procedure	target	n_sim	mean_estimate	bias	sd_estimate	rejection_rate	coverage	null_scenario	verdict	mean_ERV	mean_control	rejection_of_zero	chromosome	delete_value
+a	h	52023.0	779.0	769.0	6408.5																								
+a	m	75487.0	3346.0	3309.0	6356.5																								
+b						original strata · ERV	4.089720604959593	2.201043906230916	5.993932217585324	9176.0	10000.0	True																	
+b						original strata · control	2.371842994294059	0.6323618606115742	4.130392834939242	9176.0	10000.0	True																	
+b						original strata · ERV − control	1.7178776106655342	-0.1149121942550636	3.5606144198259644	9176.0	10000.0	True																	
+b						omit local activity · ERV	9.672062166267937	7.238044026832025	12.080020161963416	9176.0	10000.0	True																	
+b						omit local activity · control	8.71202951446545	6.398008524978824	11.059706145214667	9176.0	10000.0	True																	
+b						omit local activity · ERV − control	0.9600326518024876	-1.2802526449648002	3.149094749984026	9176.0	10000.0	True																	
+b						opportunity bins alone · ERV	12.446933636501868	9.838230146082804	15.116062872162756	9176.0	10000.0	True																	
+b						opportunity bins alone · control	11.724533282821168	9.246274917837416	14.217509805790227	9176.0	10000.0	True																	
+b						opportunity bins alone · ERV − control	0.7224003536806993	-1.6505601255688942	3.0192447982311847	9176.0	10000.0	True																	
+b						original, 2,000 draws · ERV − control	1.7178776106655378	-0.05577075581055711	3.6430248707032518	9176.0	2000.0	False																	
+b						balanced pairs (n = 5,226) · ERV − control	0.07451807302189106	-1.9948078024569078	2.100433435425607	5226.0	10000.0	True																	
+b						common support (n = 2,004) · ERV − near	1.334209316082277	-1.4843579500790602	3.8685493878478425	2004.0	10000.0	True																	
+b						common support (n = 2,004) · ERV − far	4.751496091794731	0.9672542586177314	8.158654371773137	2004.0	10000.0	True																	
+b						common support (n = 2,004) · near − far	3.417286775712455	-0.11471867254839296	6.814778852007984	2004.0	10000.0	True																	
+c						ERV	0.7131539121778292	-0.09616132294720359	1.5303775387175524																				
+c						control	0.17180959847560495	-0.4284832049638191	0.796477033807878																				
+c						"ERV −
+control"	0.5413443137022242	-0.45488671571501255	1.5388702267208323																				
+d													independent	matched	paired/bootstrap	0.0	1000.0	-0.0129419185410914	-0.0129419185410914	0.8495043812603265	0.044	0.956	True	passes	-0.0075984883272417	0.0053434302138497	0.044		
+d													independent	matched	paired/rotation	0.0	1000.0				0.05		True	passes	-0.0075984883272417	0.0053434302138497			
+d													blocks	matched	paired/bootstrap	0.0	1000.0	0.0201731665916824	0.0201731665916824	0.8749114027976324	0.05	0.95	True	passes	0.0008903403977797	-0.0192828261939026	0.05		
+d													blocks	matched	paired/rotation	0.0	1000.0				0.046		True	passes	0.0008903403977797	-0.0192828261939026			
+d													shared	matched	paired/bootstrap	0.1907578700554726	1000.0	0.1907578700554726	0.0	0.9129158247048952	0.048	0.952	True	passes	2.643186038223081	2.452428168167609	0.051		
+d													shared	matched	paired/rotation	0.0	1000.0				0.056		True	passes	2.643186038223081	2.452428168167609			
+d													shared_swap	matched	paired/bootstrap	0.0	1000.0	0.0034283353190561	0.0034283353190561	0.951987741353873	0.055	0.945	True	passes	2.600650001295124	2.597221665976068	0.055		
+d													shared_swap	matched	paired/rotation	0.0	1000.0				0.07		True	passes	2.600650001295124	2.597221665976068			
+d													shared_imbalance	matched	paired/bootstrap	2.081654921696392	1000.0	2.081654921696392	0.0	1.1052448371639536	0.063	0.937	True	passes	2.6825758367397747	0.600920915043382	0.532		
+d													shared_imbalance	matched	paired/rotation	0.0	1000.0				0.501		True	unreliable	2.6825758367397747	0.600920915043382			
+e	h																											chr1	1.140460758866292
+e	h																											chr10	1.8685550918451455
+e	h																											chr11	1.319654871454992
+e	h																											chr12	2.2970558683477327
+e	h																											chr13	1.7913652037348915
+e	h																											chr14	1.7482469599367798
+e	h																											chr15	1.6711877920934213
+e	h																											chr16	2.0195161606839935
+e	h																											chr17	1.6175163343280103
+e	h																											chr18	1.561549335146045
+e	h																											chr19	1.8326493661555276
+e	h																											chr2	1.8308198923408234
+e	h																											chr20	1.63400508573808
+e	h																											chr21	1.7495471484688894
+e	h																											chr22	1.777234868554677
+e	h																											chr3	1.9511615819023778
+e	h																											chr4	1.4998426644185812
+e	h																											chr5	1.6598295466376771
+e	h																											chr6	1.7509575350917008
+e	h																											chr7	1.9045574072941815
+e	h																											chr8	1.6578241813838765
+e	h																											chr9	1.5136059684576897
+e	m																											chr1	1.4099157978626664
+e	m																											chr10	1.8310353488904654
+e	m																											chr11	1.6734532804363793
+e	m																											chr12	1.698432121946055
+e	m																											chr13	1.6944368712079605
+e	m																											chr14	1.9614287925164082
+e	m																											chr15	1.8348114608243637
+e	m																											chr16	1.8829908728687643
+e	m																											chr17	2.0193013290730977
+e	m																											chr18	1.572348864388323
+e	m																											chr19	1.5059956531208738
+e	m																											chr2	1.820796525237021
+e	m																											chr3	1.4906111050679502
+e	m																											chr4	1.2793055840113294
+e	m																											chr5	1.530631501596429
+e	m																											chr6	2.2409650645209065
+e	m																											chr7	1.889198666350365
+e	m																											chr8	1.966022873053943
+e	m																											chr9	1.3903994882480077
