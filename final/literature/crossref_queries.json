@@ -1,0 +1,1502 @@
+{
+ "search_date": "2026-12-18",
+ "database": "Crossref",
+ "results": {
+  "Q1_all": {
+   "query": "endogenous retrovirus transposable element placenta trophoblast convergent parallel orthologous co-option",
+   "filter": {},
+   "papers": [
+    {
+     "doi": "10.1053/plac.1998.0337",
+     "title": "Expression of Endogenous Retrovirus ERV-3 Induces Differentiation in BeWo, a Choriocarcinoma Model of Human Placental Trophoblast",
+     "authors": "Lin; Xu; Rote",
+     "year": 1999,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 66
+    },
+    {
+     "doi": "10.1101/332833",
+     "title": "ERVcaller: Identify polymorphic endogenous retrovirus (ERV) and other transposable element (TE) insertions using whole-genome sequencing data",
+     "authors": "Chen; Li",
+     "year": 2018,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2019.06.183",
+     "title": "Trophoblast-specific gene expression driven by endogenous retrovirus LTRs in normal vs pre-eclamptic (PE) pregnancy.",
+     "authors": "Anwar; Singh; Herse et al.",
+     "year": 2019,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.22519.021",
+     "title": "Decision letter: Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors",
+     "authors": null,
+     "year": 2016,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1371/journal.pgen.1010458",
+     "title": "Cross-species transmission of an ancient endogenous retrovirus and convergent co-option of its envelope gene in two mammalian orders",
+     "authors": "Simpson; Kozak; Boso",
+     "year": 2022,
+     "journal": "PLOS Genetics",
+     "type": "journal-article",
+     "cited_by": 17
+    },
+    {
+     "doi": "10.1053/plac.1999.0443",
+     "title": "The Cellular Mechanism by which the Human Endogenous Retrovirus ERV-3   Gene Affects Proliferation and Differentiation in a Human Placental Trophoblast Model, BeWo",
+     "authors": "Lin; Xu; Rote",
+     "year": 2000,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 47
+    },
+    {
+     "doi": "10.1016/j.placenta.2017.08.051",
+     "title": "Placenta formation by human endogenous retrovirus is inhibited by interferons",
+     "authors": "Izumida",
+     "year": 2017,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.31274/rtd-180813-10399",
+     "title": "Integration specificity of the retrovirus-like transposable element Ty5 of Saccharomyces",
+     "authors": "Zou",
+     "year": null,
+     "journal": "",
+     "type": "dissertation",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1093/bioinformatics/btz205",
+     "title": "ERVcaller: identifying polymorphic endogenous retrovirus and other transposable element insertions using whole-genome sequencing data",
+     "authors": "Chen; Li",
+     "year": 2019,
+     "journal": "Bioinformatics",
+     "type": "journal-article",
+     "cited_by": 40
+    },
+    {
+     "doi": "10.7554/elife.22519.022",
+     "title": "Author response: Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors",
+     "authors": "Blanco-Melo; Gifford; Bieniasz",
+     "year": 2017,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2014.08.012",
+     "title": "An endogenous retrovirus involved in placental morphogenesis in Bovinae: diversity of mammalian placentas and endogenous retroviruses",
+     "authors": "Miyazawa",
+     "year": 2014,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.22519",
+     "title": "Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors",
+     "authors": "Blanco-Melo; Gifford; Bieniasz",
+     "year": 2017,
+     "journal": "eLife",
+     "type": "journal-article",
+     "cited_by": 106
+    },
+    {
+     "doi": "10.1002/1873-3468.14873/v1/review1",
+     "title": "Review for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1002/1873-3468.14873/v1/review2",
+     "title": "Review for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/s0143-4004(98)91185-7",
+     "title": "Expression of endogenous retrovirus ERV-31S concurrent with differentiation in BeWo",
+     "authors": "Lin; Xu; Rote",
+     "year": 1998,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/0042-6822(83)90281-7",
+     "title": "Efficient isolation of endogenous rhesus retrovirus from trophoblast",
+     "authors": "Stromberg; Benveniste",
+     "year": 1983,
+     "journal": "Virology",
+     "type": "journal-article",
+     "cited_by": 10
+    },
+    {
+     "doi": "10.1016/0143-4004(91)90481-t",
+     "title": "Tissue interactions in first trimester trophoblast-decidua co-cultures",
+     "authors": null,
+     "year": 1991,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 2
+    },
+    {
+     "doi": "10.1101/2020.07.24.219139",
+     "title": "Tissue-specific and interferon-inducible expression of non-functional ACE2 through endogenous retrovirus co-option",
+     "authors": "Ng; Attig; Bolland et al.",
+     "year": 2020,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 7
+    },
+    {
+     "doi": "10.1002/1873-3468.14873/v2/review1",
+     "title": "Review for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.64898/2025.12.22.696042",
+     "title": "Pervasive\n                  <i>cis</i>\n                  -regulatory co-option of a transposable element family reinforces cell identity across the mouse immune system",
+     "authors": "Chobirko; Feschotte; Grimson",
+     "year": 2025,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 1
+    }
+   ]
+  },
+  "Q1_recent": {
+   "query": "endogenous retrovirus transposable element placenta trophoblast convergent parallel orthologous co-option",
+   "filter": {
+    "from_year": 2023
+   },
+   "papers": [
+    {
+     "doi": "10.1002/1873-3468.14873/v1/review1",
+     "title": "Review for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1002/1873-3468.14873/v1/review2",
+     "title": "Review for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1002/1873-3468.14873/v2/review1",
+     "title": "Review for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.64898/2025.12.22.696042",
+     "title": "Pervasive\n                  <i>cis</i>\n                  -regulatory co-option of a transposable element family reinforces cell identity across the mouse immune system",
+     "authors": "Chobirko; Feschotte; Grimson",
+     "year": 2025,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 1
+    },
+    {
+     "doi": "10.1002/1873-3468.14873/v1/decision1",
+     "title": "Decision letter for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1002/1873-3468.14873/v2/decision1",
+     "title": "Decision letter for \"Characterization of the endogenous retrovirus-derived placenta-specific soluble protein EnvV-Fca from domestic cats\"",
+     "authors": null,
+     "year": 2024,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1186/s13100-025-00361-0",
+     "title": "Co-option of an endogenous retrovirus (LTR7-HERVH) in early human embryogenesis: becoming useful and going unnoticed",
+     "authors": "Izsv\u00e1k; Ma; Singh et al.",
+     "year": 2025,
+     "journal": "Mobile DNA",
+     "type": "journal-article",
+     "cited_by": 11
+    },
+    {
+     "doi": "10.1016/j.placenta.2024.07.059",
+     "title": "Decidual natural killer cells drive extravillous trophoblast developmental pathways: evidence from trophoblast organoid co-cultures",
+     "authors": "Zych; Lo; Patton et al.",
+     "year": 2024,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1038/s44319-024-00118-5",
+     "title": "Jump-starting life: balancing transposable element co-option and genome integrity in the developing mammalian embryo",
+     "authors": "Oomen; Torres-Padilla",
+     "year": 2024,
+     "journal": "EMBO Reports",
+     "type": "journal-article",
+     "cited_by": 35
+    },
+    {
+     "doi": "10.1101/2025.03.01.640934",
+     "title": "Transposable element co-option drives transcription factor neofunctionalization",
+     "authors": "ROSSPOPOFF; Milovanovic; Offner et al.",
+     "year": 2025,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 3
+    },
+    {
+     "doi": "10.1101/2024.01.28.577663",
+     "title": "Characterization of the placenta-specific EnvV2-Fca soluble protein derived from endogenous retrovirus",
+     "authors": "Pramono; Sugimoto; Kimura et al.",
+     "year": 2024,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.64898/2026.01.18.700148",
+     "title": "Transposable element-mediated co-option drives the evolution of the miRNA regulatory system in\n                  <i>Oryza</i>\n                  AA-genome species",
+     "authors": "Zhang; Taylor; Zhang et al.",
+     "year": 2026,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1098/rspb.2025.3016/v2/review2",
+     "title": "Review for \"Co-option of stomata in the convergent evolution of fern nectaries\"",
+     "authors": null,
+     "year": 2026,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1098/rspb.2025.3016/v1/review2",
+     "title": "Review for \"Co-option of stomata in the convergent evolution of fern nectaries\"",
+     "authors": null,
+     "year": 2026,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1098/rspb.2025.3016/v2/review1",
+     "title": "Review for \"Co-option of stomata in the convergent evolution of fern nectaries\"",
+     "authors": null,
+     "year": 2026,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1098/rspb.2025.3016/v1/review1",
+     "title": "Review for \"Co-option of stomata in the convergent evolution of fern nectaries\"",
+     "authors": null,
+     "year": 2025,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa0",
+     "title": "Reviewer #3 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa3",
+     "title": "eLife Assessment: ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": "Bourc'his",
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.20944/preprints202506.1087.v1",
+     "title": "Co-Cultivation Assays for Detecting Infectious Human-Tropic Porcine Endogenous Retrovirus (PERV)",
+     "authors": "Denner",
+     "year": 2025,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 3
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa2",
+     "title": "Reviewer #1 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    }
+   ]
+  },
+  "Q2_all": {
+   "query": "ERV LTR trophoblast stem cell H3K27ac enhancer mouse human",
+   "filter": {},
+   "papers": [
+    {
+     "doi": "10.1093/nar/gkg646",
+     "title": "The ERV-9 LTR enhancer is not blocked by the HS5 insulator and synthesizes through the HS5 site non-coding, long RNAs that regulate LTR enhancer function",
+     "authors": "Ling",
+     "year": 2003,
+     "journal": "Nucleic Acids Research",
+     "type": "journal-article",
+     "cited_by": 17
+    },
+    {
+     "doi": "10.26226/morressier.5912d9efd462b8029238686f",
+     "title": "Galectin-1 Regulates Mouse Trophoblast Stem Cell Migration and Invasion",
+     "authors": "YOU",
+     "year": 2017,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1385/1-59745-037-5:35",
+     "title": "Derivation and Culture of Mouse Trophoblast Stem Cells In Vitro",
+     "authors": "Tanaka",
+     "year": null,
+     "journal": "Embryonic Stem Cell Protocols",
+     "type": "book-chapter",
+     "cited_by": 12
+    },
+    {
+     "doi": "10.1074/jbc.m508138200",
+     "title": "The Long Terminal Repeat (LTR) of ERV-9 Human Endogenous Retrovirus Binds to NF-Y in the Assembly of an Active LTR Enhancer Complex NF-Y/MZF1/GATA-2",
+     "authors": "Yu; Zhu; Pi et al.",
+     "year": 2005,
+     "journal": "Journal of Biological Chemistry",
+     "type": "journal-article",
+     "cited_by": 49
+    },
+    {
+     "doi": "10.1186/s13100-023-00290-w",
+     "title": "Expression of down-regulated ERV LTR elements associates with immune activation in human small-cell lung cancers",
+     "authors": "Russo; Morelli; Capranico",
+     "year": 2023,
+     "journal": "Mobile DNA",
+     "type": "journal-article",
+     "cited_by": 10
+    },
+    {
+     "doi": "10.7554/elife.10870.005",
+     "title": "Figure 1\u2014figure supplement 2. Super-enhancer profiling in SCC-SCs.",
+     "authors": null,
+     "year": null,
+     "journal": "",
+     "type": "component",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.ydbio.2007.03.394",
+     "title": "WITHDRAWN: Genetic regulation of trophoblast and trophoblast stem cell self-renewal in the mouse",
+     "authors": "Ralston; Rossant",
+     "year": 2007,
+     "journal": "Developmental Biology",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1093/nar/gkx055",
+     "title": "Long non-coding RNAs transcribed by ERV-9 LTR retrotransposon act in cis to modulate long-range LTR enhancer function",
+     "authors": "Hu; Pi; Zhu et al.",
+     "year": 2017,
+     "journal": "Nucleic Acids Research",
+     "type": "journal-article",
+     "cited_by": 13
+    },
+    {
+     "doi": "10.70675/eaa582b4z6354z49dcz92e9z950e70c9fdd5",
+     "title": "Human trophoblast lineage characterisation with stem cell models : a dive into human placental development",
+     "authors": "Castel",
+     "year": null,
+     "journal": "",
+     "type": "dissertation",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.stemcr.2025.102705",
+     "title": "Dissecting Oct4 enhancer function in pluripotent stem cells and mouse embryogenesis",
+     "authors": "Bates; Nichols",
+     "year": 2025,
+     "journal": "Stem Cell Reports",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1002/9780470151808.sc01e04s7",
+     "title": "Isolation and Manipulation of Mouse Trophoblast Stem Cells",
+     "authors": "Himeno; Tanaka; Kunath",
+     "year": 2008,
+     "journal": "Current Protocols in Stem Cell Biology",
+     "type": "journal-article",
+     "cited_by": 21
+    },
+    {
+     "doi": "10.1016/j.ydbio.2007.03.586",
+     "title": "Genetic regulation of trophoblast and trophoblast stem cell self-renewal in the mouse",
+     "authors": "Ralston; Rossant",
+     "year": 2007,
+     "journal": "Developmental Biology",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1385/1-59259-983-4:123",
+     "title": "Mouse Trophoblast Stem Cells",
+     "authors": "Quinn; Kunath; Rossant",
+     "year": null,
+     "journal": "Placenta and Trophoblast",
+     "type": "book-chapter",
+     "cited_by": 4
+    },
+    {
+     "doi": "10.1016/j.placenta.2017.03.004",
+     "title": "Mouse prolyl oligopeptidase plays a role in trophoblast stem cell differentiation into trophoblast giant cell and spongiotrophoblast",
+     "authors": "Maruyama; Matsubara; Kimura",
+     "year": 2017,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 8
+    },
+    {
+     "doi": "10.1101/2023.09.29.558846",
+     "title": "Folate depletion alters mouse trophoblast stem cell regulation\n                  <i>in vitro</i>",
+     "authors": "Rakoczy; Watson",
+     "year": 2023,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1002/9780470151808.sc01e04s32",
+     "title": "Isolation and Manipulation of Mouse Trophoblast Stem Cells",
+     "authors": "Hayakawa; Himeno; Tanaka et al.",
+     "year": 2015,
+     "journal": "Current Protocols in Stem Cell Biology",
+     "type": "journal-article",
+     "cited_by": 22
+    },
+    {
+     "doi": "10.64898/2026.11.23.768445",
+     "title": "Lineage-specific LTR Retrotransposon Repertoires Engage OCT4\u2013SOX2\u2013SMARCA4 Chromatin Regulatory Architecture in Mouse and Human Pluripotent Stem Cells",
+     "authors": "Suzuki; Ichiyanagi",
+     "year": 2026,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1007/978-1-0716-5539-9_18",
+     "title": "Mapping Stage-Specific Enhancer Dynamics During the Specification of Human Trophoblast Lineage",
+     "authors": "Choi; Guo; Kim",
+     "year": 2026,
+     "journal": "Methods in Molecular Biology",
+     "type": "book-chapter",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.stem.2024.07.008",
+     "title": "Common and uncommon findings in marmoset and human trophoblast stem cells",
+     "authors": "Okae; Shibata; Arima",
+     "year": 2024,
+     "journal": "Cell Stem Cell",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.40760.005",
+     "title": "Figure 1\u2014source data 1. Enhancer indel mutations detected from H3K27ac ChIP-seq data in cell lines and primary tumors.",
+     "authors": null,
+     "year": null,
+     "journal": "",
+     "type": "component",
+     "cited_by": 0
+    }
+   ]
+  },
+  "Q2_recent": {
+   "query": "ERV LTR trophoblast stem cell H3K27ac enhancer mouse human",
+   "filter": {
+    "from_year": 2023
+   },
+   "papers": [
+    {
+     "doi": "10.1186/s13100-023-00290-w",
+     "title": "Expression of down-regulated ERV LTR elements associates with immune activation in human small-cell lung cancers",
+     "authors": "Russo; Morelli; Capranico",
+     "year": 2023,
+     "journal": "Mobile DNA",
+     "type": "journal-article",
+     "cited_by": 10
+    },
+    {
+     "doi": "10.1016/j.stemcr.2025.102705",
+     "title": "Dissecting Oct4 enhancer function in pluripotent stem cells and mouse embryogenesis",
+     "authors": "Bates; Nichols",
+     "year": 2025,
+     "journal": "Stem Cell Reports",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1101/2023.09.29.558846",
+     "title": "Folate depletion alters mouse trophoblast stem cell regulation\n                  <i>in vitro</i>",
+     "authors": "Rakoczy; Watson",
+     "year": 2023,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.64898/2026.11.23.768445",
+     "title": "Lineage-specific LTR Retrotransposon Repertoires Engage OCT4\u2013SOX2\u2013SMARCA4 Chromatin Regulatory Architecture in Mouse and Human Pluripotent Stem Cells",
+     "authors": "Suzuki; Ichiyanagi",
+     "year": 2026,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1007/978-1-0716-5539-9_18",
+     "title": "Mapping Stage-Specific Enhancer Dynamics During the Specification of Human Trophoblast Lineage",
+     "authors": "Choi; Guo; Kim",
+     "year": 2026,
+     "journal": "Methods in Molecular Biology",
+     "type": "book-chapter",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.stem.2024.07.008",
+     "title": "Common and uncommon findings in marmoset and human trophoblast stem cells",
+     "authors": "Okae; Shibata; Arima",
+     "year": 2024,
+     "journal": "Cell Stem Cell",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1093/nar/gkad215",
+     "title": "Super-enhancer-associated transcription factors collaboratively regulate trophoblast-active gene expression programs in human trophoblast stem cells",
+     "authors": "Kim; Adu-Gyamfi; Kim et al.",
+     "year": 2023,
+     "journal": "Nucleic Acids Research",
+     "type": "journal-article",
+     "cited_by": 37
+    },
+    {
+     "doi": "10.1016/j.placenta.2023.11.009",
+     "title": "Folate-depletion alters mouse trophoblast stem cell regulation in vitro",
+     "authors": "Rakoczy; Watson",
+     "year": 2023,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.reth.2024.08.020",
+     "title": "Effect of a FOXO1 inhibitor on trophoblast differentiation from human pluripotent stem cells and ERV-associated gene expression",
+     "authors": "Tanaka; Koyanagi-Aoi; Nakagawa et al.",
+     "year": 2024,
+     "journal": "Regenerative Therapy",
+     "type": "journal-article",
+     "cited_by": 2
+    },
+    {
+     "doi": "10.1016/j.placenta.2025.08.292",
+     "title": "Investigating Stem Cell Antigen-1 Expression and Effects in Mouse Trophoblast Stem Cells",
+     "authors": "Tang; Natale; Noordhof et al.",
+     "year": 2025,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1186/s13287-025-04487-z",
+     "title": "A roadmap towards targeted differentiation of mouse trophoblast stem cells into cell types of the feto-maternal exchange surface",
+     "authors": "Ballasy; Radford; Mohammad et al.",
+     "year": 2025,
+     "journal": "Stem Cell Research &amp; Therapy",
+     "type": "journal-article",
+     "cited_by": 3
+    },
+    {
+     "doi": "10.20944/preprints202605.1472.v1",
+     "title": "Advancing Human Placental Modeling Through Stem-Cell-Derived Trophoblast Organoids and Reprogramming Innovations",
+     "authors": "Jash; Sedivy",
+     "year": 2026,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1093/jmcb/mjad045",
+     "title": "The transcriptional activator Klf5 recruits p300-mediated H3K27ac for maintaining trophoblast stem cell pluripotency",
+     "authors": "Dou; Wu; Zhang et al.",
+     "year": 2023,
+     "journal": "Journal of Molecular Cell Biology",
+     "type": "journal-article",
+     "cited_by": 14
+    },
+    {
+     "doi": "10.1016/j.stemcr.2025.102706",
+     "title": "Dissecting Oct4 enhancer function in pluripotent stem cells and mouse embryogenesis",
+     "authors": "Schmitz; Okamura; Sakurai et al.",
+     "year": 2025,
+     "journal": "Stem Cell Reports",
+     "type": "journal-article",
+     "cited_by": 3
+    },
+    {
+     "doi": "10.1016/j.placenta.2023.07.076",
+     "title": "Human trophoblast stem cell culture and differentiation: the devil is in the details",
+     "authors": "Rao",
+     "year": 2023,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1038/s41598-023-37977-2",
+     "title": "Molecular determinants of epithelial mesenchymal transition in mouse placenta and trophoblast stem cell",
+     "authors": "Jena; Das; Chakraborty et al.",
+     "year": 2023,
+     "journal": "Scientific Reports",
+     "type": "journal-article",
+     "cited_by": 13
+    },
+    {
+     "doi": "10.1007/7651_2025_646",
+     "title": "3D In Vitro Culture of Early Mouse Embryos and Trophoblast Tissue Explants",
+     "authors": "Prit; Jaitly; Govindasamy et al.",
+     "year": 2025,
+     "journal": "Methods in Molecular Biology",
+     "type": "book-chapter",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1007/7651_2025_648",
+     "title": "Direct Reprogramming of Human Fibroblasts into Fully Functional Trophoblast Stem Cells",
+     "authors": "Azagury; Buganim",
+     "year": 2025,
+     "journal": "Methods in Molecular Biology",
+     "type": "book-chapter",
+     "cited_by": 1
+    },
+    {
+     "doi": "10.3390/biomedicines14081729",
+     "title": "Advancing Human Placental Modeling Through Stem-Cell-Derived Trophoblast Organoids and Reprogramming Innovations",
+     "authors": "Jash; Sedivy",
+     "year": 2026,
+     "journal": "Biomedicines",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.devcel.2024.03.029",
+     "title": "Unlocking trophectoderm mysteries: In\u00a0vivo and in\u00a0vitro perspectives on human and mouse trophoblast fate induction",
+     "authors": "Azagury; Buganim",
+     "year": 2024,
+     "journal": "Developmental Cell",
+     "type": "journal-article",
+     "cited_by": 17
+    }
+   ]
+  },
+  "Q3_all": {
+   "query": "transposable element orthologous gene syntenic regulatory turnover independent recruitment convergent regulation",
+   "filter": {},
+   "papers": [
+    {
+     "doi": "10.3030/658726",
+     "title": "",
+     "authors": null,
+     "year": null,
+     "journal": "",
+     "type": "grant",
+     "cited_by": null
+    },
+    {
+     "doi": "10.7554/elife.20777.055",
+     "title": "Decision letter: Population scale mapping of transposable element diversity reveals links to gene regulation and epigenomic variation",
+     "authors": null,
+     "year": 2016,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.35802/337181",
+     "title": "",
+     "authors": null,
+     "year": null,
+     "journal": "",
+     "type": "grant",
+     "cited_by": null
+    },
+    {
+     "doi": "10.1016/j.bbagrm.2016.05.010",
+     "title": "Transposable element influences on gene expression in plants",
+     "authors": "Hirsch; Springer",
+     "year": 2017,
+     "journal": "Biochimica et Biophysica Acta (BBA) - Gene Regulatory Mechanisms",
+     "type": "journal-article",
+     "cited_by": 284
+    },
+    {
+     "doi": "10.1002/bies.201700155",
+     "title": "Transposable Element Mediated Innovation in Gene Regulatory Landscapes of Cells: Re\u2010Visiting the \u201cGene\u2010Battery\u201d Model",
+     "authors": "Sundaram; Wang",
+     "year": 2017,
+     "journal": "BioEssays",
+     "type": "journal-article",
+     "cited_by": 51
+    },
+    {
+     "doi": "10.1016/j.gene.2010.12.010",
+     "title": "Epigenetic regulation of transposable element derived human gene promoters",
+     "authors": "Huda; Bowen; Conley et al.",
+     "year": 2011,
+     "journal": "Gene",
+     "type": "journal-article",
+     "cited_by": 42
+    },
+    {
+     "doi": "10.1016/j.gene.2024.148988",
+     "title": "Syntenic lncRNA locus exhibits DNA regulatory functions with sequence evolution",
+     "authors": "Ranjan; Scaria; Sivasubbu",
+     "year": 2025,
+     "journal": "Gene",
+     "type": "journal-article",
+     "cited_by": 7
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa0",
+     "title": "Reviewer #3 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa3",
+     "title": "eLife Assessment: ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": "Bourc'his",
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa2",
+     "title": "Reviewer #1 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa1",
+     "title": "Reviewer #2 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1021/acssynbio.7b00094.s001",
+     "title": "Plant-Derived Transcription Factors for Orthologous Regulation of Gene Expression in the Yeast Saccharomyces cerevisiae",
+     "authors": null,
+     "year": null,
+     "journal": "",
+     "type": "component",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1101/2021.02.18.431864",
+     "title": "pSONIC: Ploidy-aware Syntenic Orthologous Networks Identified via Collinearity",
+     "authors": "Conover; Sharbrough; Wendel",
+     "year": 2021,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 2
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa0",
+     "title": "Reviewer #3 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.3.sa2",
+     "title": "Reviewer #2 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1093/hr/uhae118",
+     "title": "Transposable elements in Rosaceae: insights into genome evolution, expression dynamics, and syntenic gene regulation",
+     "authors": "Yu; Li; Wang et al.",
+     "year": 2024,
+     "journal": "Horticulture Research",
+     "type": "journal-article",
+     "cited_by": 27
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa1",
+     "title": "Reviewer #2 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa3",
+     "title": "eLife Assessment: ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": "Weigel",
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1021/acssynbio.7b00094.s003",
+     "title": "Plant-Derived Transcription Factors for Orthologous Regulation of Gene Expression in the Yeast Saccharomyces cerevisiae",
+     "authors": null,
+     "year": null,
+     "journal": "",
+     "type": "component",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa2",
+     "title": "Reviewer #1 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    }
+   ]
+  },
+  "Q3_recent": {
+   "query": "transposable element orthologous gene syntenic regulatory turnover independent recruitment convergent regulation",
+   "filter": {
+    "from_year": 2023
+   },
+   "papers": [
+    {
+     "doi": "10.1016/j.gene.2024.148988",
+     "title": "Syntenic lncRNA locus exhibits DNA regulatory functions with sequence evolution",
+     "authors": "Ranjan; Scaria; Sivasubbu",
+     "year": 2025,
+     "journal": "Gene",
+     "type": "journal-article",
+     "cited_by": 7
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa0",
+     "title": "Reviewer #3 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa3",
+     "title": "eLife Assessment: ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": "Bourc'his",
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa2",
+     "title": "Reviewer #1 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.1.sa1",
+     "title": "Reviewer #2 (Public Review): ZMYM2 controls transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa0",
+     "title": "Reviewer #3 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.3.sa2",
+     "title": "Reviewer #2 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.3.sa0",
+     "title": "eLife assessment: ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": "Weigel",
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa1",
+     "title": "Reviewer #2 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1093/hr/uhae118",
+     "title": "Transposable elements in Rosaceae: insights into genome evolution, expression dynamics, and syntenic gene regulation",
+     "authors": "Yu; Li; Wang et al.",
+     "year": 2024,
+     "journal": "Horticulture Research",
+     "type": "journal-article",
+     "cited_by": 27
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa3",
+     "title": "eLife Assessment: ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": "Weigel",
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.2.sa2",
+     "title": "Reviewer #1 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.3.sa1",
+     "title": "Reviewer #1 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.7554/elife.86669.3.sa3",
+     "title": "Reviewer #3 (Public Review): ZMYM2 controls human transposable element transcription through distinct co-regulatory complexes",
+     "authors": null,
+     "year": 2023,
+     "journal": "",
+     "type": "peer-review",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1101/2024.04.02.587720",
+     "title": "Transposable element products, functions, and regulatory networks in Arabidopsis",
+     "authors": "Borred\u00e1; Leduque; Colot et al.",
+     "year": 2024,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 9
+    },
+    {
+     "doi": "10.1101/2024.09.15.613132",
+     "title": "Regulatory logic and transposable element dynamics in nematode worm genomes",
+     "authors": "Fierst; Eggers",
+     "year": 2024,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.64898/2026.07.28.740948",
+     "title": "Multiomic Integration Reveals Transposable Element\u2013Embedded Regulatory Variants Underlying Brain Aging",
+     "authors": "Chatterjee; Feng; Zhang et al.",
+     "year": 2026,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1101/2025.10.15.682527",
+     "title": "Gene regulatory innovations from transposable elements in mammalian cerebellum development",
+     "authors": "Yamada; Sepp; Sarropoulos et al.",
+     "year": 2025,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1101/2024.07.13.603364",
+     "title": "Maintenance of long-term transposable element activity through regulation by nonautonomous elements",
+     "authors": "Omole; Czuppon",
+     "year": 2024,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 2
+    },
+    {
+     "doi": "10.21203/rs.3.rs-6279618/v1",
+     "title": "MER57E3 transposable element subfamily co-opted for gene regulation in human early neural development",
+     "authors": "Paz; Yildiz; Kim et al.",
+     "year": 2025,
+     "journal": "",
+     "type": "posted-content",
+     "cited_by": 0
+    }
+   ]
+  },
+  "Q4_all": {
+   "query": "ZFP42 trophoblast placenta LTR retrovirus",
+   "filter": {},
+   "papers": [
+    {
+     "doi": "10.1053/plac.1998.0337",
+     "title": "Expression of Endogenous Retrovirus ERV-3 Induces Differentiation in BeWo, a Choriocarcinoma Model of Human Placental Trophoblast",
+     "authors": "Lin; Xu; Rote",
+     "year": 1999,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 66
+    },
+    {
+     "doi": "10.1016/j.placenta.2019.06.183",
+     "title": "Trophoblast-specific gene expression driven by endogenous retrovirus LTRs in normal vs pre-eclamptic (PE) pregnancy.",
+     "authors": "Anwar; Singh; Herse et al.",
+     "year": 2019,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1053/plac.1999.0443",
+     "title": "The Cellular Mechanism by which the Human Endogenous Retrovirus ERV-3   Gene Affects Proliferation and Differentiation in a Human Placental Trophoblast Model, BeWo",
+     "authors": "Lin; Xu; Rote",
+     "year": 2000,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 47
+    },
+    {
+     "doi": "10.1385/1-59259-989-3:1",
+     "title": "Placenta and Trophoblast: Methods and Protocols: Overview II",
+     "authors": "Soares; Hunt",
+     "year": null,
+     "journal": "Placenta and Trophoblast",
+     "type": "book-chapter",
+     "cited_by": 1
+    },
+    {
+     "doi": "10.1016/j.placenta.2017.07.056",
+     "title": "Early mouse trophoblast",
+     "authors": "Hemberger",
+     "year": 2017,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/s0143-4004(05)80078-5",
+     "title": "Integrin expression by the normal invasive trophoblast, SV40 tag transformed premalignant trophoblast and choriocarcinomas",
+     "authors": null,
+     "year": 1995,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2025.08.019",
+     "title": "Decoding Iron\u2013Oxygen Regulation of Extravillous Trophoblast Migration and Invasion through Trophoblast Organoids",
+     "authors": "Liu; Caniggia",
+     "year": 2025,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2021.09.020",
+     "title": "Trophoblast Research Editorial",
+     "authors": "Chamley",
+     "year": 2021,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1385/1-59259-983-4:409",
+     "title": "Microarray Analysis of Trophoblast Cells",
+     "authors": "Budhraja; Sadovsky",
+     "year": null,
+     "journal": "Placenta and Trophoblast",
+     "type": "book-chapter",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1385/1-59259-989-3:45",
+     "title": "In Vitro Analysis of Trophoblast Invasion",
+     "authors": "Aplin",
+     "year": null,
+     "journal": "Placenta and Trophoblast",
+     "type": "book-chapter",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2008.12.001",
+     "title": "Adhesion Molecules in Human Trophoblast \u2013 A Review. I. Villous Trophoblast",
+     "authors": "Aplin; Jones; Harris",
+     "year": 2009,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 80
+    },
+    {
+     "doi": "10.1016/j.placenta.2017.08.051",
+     "title": "Placenta formation by human endogenous retrovirus is inhibited by interferons",
+     "authors": "Izumida",
+     "year": 2017,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2008.12.003",
+     "title": "Adhesion Molecules in Human Trophoblast \u2013 A Review. II. Extravillous Trophoblast",
+     "authors": "Harris; Jones; Aplin",
+     "year": 2009,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 77
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.05.017",
+     "title": "Trophoblast research editorial 2026",
+     "authors": "Chamley",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1385/1-59259-983-4:147",
+     "title": "Connexins and Trophoblast Cell Lineage Development",
+     "authors": "Kibschull; Winterhager",
+     "year": null,
+     "journal": "Placenta and Trophoblast",
+     "type": "book-chapter",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/0143-4004(91)90392-s",
+     "title": "Function of TGF\u03b2 in trophoblast differentiation",
+     "authors": null,
+     "year": 1991,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/s0143-4004(97)80079-3",
+     "title": "Extravillous trophoblast in the human placenta",
+     "authors": "Kaufmann; Castellucci",
+     "year": 1997,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 38
+    },
+    {
+     "doi": "10.1016/s0143-4004(05)80140-7",
+     "title": "Enrichment of fetal trophoblast cells from maternal peripheral blood and multiparameter in situ analysis of trophoblast cells",
+     "authors": null,
+     "year": 1995,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1385/1-59259-983-4:217",
+     "title": "Production of Human Trophoblast Cell Lines",
+     "authors": "Whitley",
+     "year": null,
+     "journal": "Placenta and Trophoblast",
+     "type": "book-chapter",
+     "cited_by": 1
+    },
+    {
+     "doi": "10.1385/1-59259-983-4:123",
+     "title": "Mouse Trophoblast Stem Cells",
+     "authors": "Quinn; Kunath; Rossant",
+     "year": null,
+     "journal": "Placenta and Trophoblast",
+     "type": "book-chapter",
+     "cited_by": 4
+    }
+   ]
+  },
+  "Q4_recent": {
+   "query": "ZFP42 trophoblast placenta LTR retrovirus",
+   "filter": {
+    "from_year": 2023
+   },
+   "papers": [
+    {
+     "doi": "10.1016/j.placenta.2025.08.019",
+     "title": "Decoding Iron\u2013Oxygen Regulation of Extravillous Trophoblast Migration and Invasion through Trophoblast Organoids",
+     "authors": "Liu; Caniggia",
+     "year": 2025,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.05.017",
+     "title": "Trophoblast research editorial 2026",
+     "authors": "Chamley",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.08.078",
+     "title": "Low oxygen enhances trophoblast stem cell proliferation and minimizes spontaneous differentiation to mature trophoblast lineages.",
+     "authors": "Stirling; Gamage; James",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2024.05.034",
+     "title": "Extravillous trophoblast: Villain or victim in placenta accreta spectrum?",
+     "authors": "Illsley; Zamudio",
+     "year": 2024,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2023.08.064",
+     "title": "Trophoblast Research editorial 2023 issue 41",
+     "authors": "Chamley",
+     "year": 2023,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2023.07.027",
+     "title": "Treating the trophoblast in fetal growth restriction",
+     "authors": "Jones",
+     "year": 2023,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2023.07.286",
+     "title": "Low oxygen drives expansion of the extravillous trophoblast progenitor pool and blunts extravillous trophoblast maturation",
+     "authors": "McNeill; Shen; Korthauer et al.",
+     "year": 2023,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2024.09.004",
+     "title": "Trophoblast Research Editorial 27th International Federation of Placenta Associations Conference, Rotorua, New Zealand",
+     "authors": "Chamley",
+     "year": 2024,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.08.099",
+     "title": "Decidual Cell-Extravillous Trophoblast Cell Interactions",
+     "authors": "Speckhart; Soares",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2023.07.010",
+     "title": "Downregulation of CLDN1 impairs trophoblast invasion and endovascular trophoblast differentiation in early-onset preeclampsia",
+     "authors": "Jin; Zhou; Liu et al.",
+     "year": 2023,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 4
+    },
+    {
+     "doi": "10.1016/j.placenta.2025.08.322",
+     "title": "Study of the molecular basis of human trophoblast fusion",
+     "authors": "Benouda",
+     "year": 2025,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2024.07.059",
+     "title": "Decidual natural killer cells drive extravillous trophoblast developmental pathways: evidence from trophoblast organoid co-cultures",
+     "authors": "Zych; Lo; Patton et al.",
+     "year": 2024,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2025.08.302",
+     "title": "Semaglutide Rewires Placental Trophoblast Dynamics: Effects on Survival and Signaling",
+     "authors": "Arroyo",
+     "year": 2025,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2024.05.043",
+     "title": "IGF2 modulates the communication between trophoblast and dNK cells",
+     "authors": "Umana-Perez",
+     "year": 2024,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.02.009",
+     "title": "Epithelial-mesenchymal plasticity in trophoblast differentiation",
+     "authors": "Illsley; Zamudio",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 3
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.08.005",
+     "title": "Trophoblast extracellular vesicles, regulators of maternal and life-long physiology",
+     "authors": "Chamley",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.08.305",
+     "title": "Spatial Analysis of Trophoblast Subpopulation Localization in Early Placental Villi",
+     "authors": "Chigusa",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.08.275",
+     "title": "Antidepressant Escitalopram modulates trophoblast cell functions",
+     "authors": "Gupta; Verma; Dhole et al.",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.08.134",
+     "title": "Trophoblast Extracellular Vesicles: Route-Dependent Immunomodulation in Pregnancy",
+     "authors": "Shen; Peak; Chamley",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    },
+    {
+     "doi": "10.1016/j.placenta.2026.08.181",
+     "title": "ISM2 regulates extravillous trophoblast differentiation and invasion in human trophoblast stem cells",
+     "authors": "Guettler; Gong; Avellino et al.",
+     "year": 2026,
+     "journal": "Placenta",
+     "type": "journal-article",
+     "cited_by": 0
+    }
+   ]
+  }
+ }
+}

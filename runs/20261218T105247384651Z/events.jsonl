@@ -1,0 +1,8 @@
+{"time": "2026-12-18T10:52:47.451930+00:00", "stage": "self_test", "status": "complete", "detail": "Boundary and conditional probability checks passed"}
+{"time": "2026-12-18T10:52:47.452015+00:00", "stage": "benchmark", "status": "started", "detail": ""}
+{"time": "2026-12-18T10:52:48.974702+00:00", "stage": "benchmark", "status": "complete", "detail": ""}
+{"time": "2026-12-18T10:52:48.974769+00:00", "stage": "annotation_h", "status": "started", "detail": ""}
+{"time": "2026-12-18T10:53:25.403016+00:00", "stage": "annotation_h", "status": "complete", "detail": ""}
+{"time": "2026-12-18T10:53:25.403124+00:00", "stage": "annotation_m", "status": "started", "detail": ""}
+{"time": "2026-12-18T10:53:46.631980+00:00", "stage": "annotation_m", "status": "failed", "detail": "mgtf unavailable after retries"}
+{"time": "2026-12-18T10:53:46.632049+00:00", "stage": "genome", "status": "unavailable", "detail": "One or both annotation sets missing"}

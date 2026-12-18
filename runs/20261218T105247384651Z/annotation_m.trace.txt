@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/claude/exp2_claude/run_exp2.py", line 817, in attempt
+    x=task()
+  File "/home/claude/exp2_claude/run_exp2.py", line 832, in <lambda>
+    by={sp:attempt("annotation_"+sp,lambda:annotate(sp)) for sp in "hm"}
+                                           ~~~~~~~~^^^^
+  File "/home/claude/exp2_claude/run_exp2.py", line 404, in annotate
+    p={k:fetch(sp+k) for k in ["sizes","gtf",*MARKS,"rmsk"]}
+         ~~~~~^^^^^^
+  File "/home/claude/exp2_claude/run_exp2.py", line 167, in fetch
+    check(p.is_file(),key+" unavailable after retries")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/exp2_claude/run_exp2.py", line 123, in check
+    raise ValueError(why)
+ValueError: mgtf unavailable after retries

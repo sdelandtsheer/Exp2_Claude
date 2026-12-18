@@ -1,0 +1,15 @@
+{
+  "status": "BENCHMARK_ONLY",
+  "worker_return": 0,
+  "termination": "Worker returned normally",
+  "claim": "The selected-family benchmark was reproduced. The expanded hypothesis remains untested.",
+  "benchmark": true,
+  "expanded": false,
+  "outgroups": false,
+  "release": "internal analysis only",
+  "independent_origin": "unresolved",
+  "utc": "2026-12-18T10:54:55.269942+00:00",
+  "changed_inputs": [],
+  "specificity": "unresolved",
+  "external_check": "unavailable"
+}

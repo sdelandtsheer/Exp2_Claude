@@ -1,0 +1,169 @@
+{
+  "n": 9176,
+  "components": 4941,
+  "largest": 15,
+  "double_discordant": 20,
+  "stable_bootstrap_layout": true,
+  "seed": 20261216,
+  "replicates": 10000,
+  "columns": [
+    "ERV",
+    "control",
+    "direct",
+    "preference"
+  ],
+  "results": [
+    {
+      "adjustment": "original",
+      "statistic": "ERV",
+      "estimate": 4.089720604959593,
+      "lower": 2.201043906230916,
+      "upper": 5.993932217585324
+    },
+    {
+      "adjustment": "original",
+      "statistic": "control",
+      "estimate": 2.371842994294059,
+      "lower": 0.6323618606115742,
+      "upper": 4.130392834939242
+    },
+    {
+      "adjustment": "original",
+      "statistic": "direct",
+      "estimate": 1.7178776106655342,
+      "lower": -0.11491219425506366,
+      "upper": 3.5606144198259644
+    },
+    {
+      "adjustment": "original",
+      "statistic": "preference",
+      "estimate": 0.9418895039507242,
+      "lower": -0.068621848923329,
+      "upper": 1.8068953088006383
+    },
+    {
+      "adjustment": "omit_activity",
+      "statistic": "ERV",
+      "estimate": 9.672062166267937,
+      "lower": 7.238044026832025,
+      "upper": 12.080020161963416
+    },
+    {
+      "adjustment": "omit_activity",
+      "statistic": "control",
+      "estimate": 8.71202951446545,
+      "lower": 6.398008524978824,
+      "upper": 11.059706145214669
+    },
+    {
+      "adjustment": "omit_activity",
+      "statistic": "direct",
+      "estimate": 0.9600326518024875,
+      "lower": -1.2802526449648002,
+      "upper": 3.149094749984026
+    },
+    {
+      "adjustment": "omit_activity",
+      "statistic": "preference",
+      "estimate": 0.8817835699650989,
+      "lower": -0.0452816803559406,
+      "upper": 1.8508640037073951
+    },
+    {
+      "adjustment": "opportunities_only",
+      "statistic": "ERV",
+      "estimate": 12.446933636501868,
+      "lower": 9.838230146082804,
+      "upper": 15.116062872162757
+    },
+    {
+      "adjustment": "opportunities_only",
+      "statistic": "control",
+      "estimate": 11.724533282821168,
+      "lower": 9.246274917837415,
+      "upper": 14.217509805790227
+    },
+    {
+      "adjustment": "opportunities_only",
+      "statistic": "direct",
+      "estimate": 0.7224003536806993,
+      "lower": -1.6505601255688942,
+      "upper": 3.0192447982311847
+    },
+    {
+      "adjustment": "opportunities_only",
+      "statistic": "preference",
+      "estimate": 0.8754741206845491,
+      "lower": -0.05054408683984127,
+      "upper": 1.847168102694516
+    },
+    {
+      "adjustment": "omit_activity",
+      "statistic": "direct_minus_original",
+      "estimate": -0.7578449588630467,
+      "lower": -1.9782175675924247,
+      "upper": 0.40531465707902153
+    },
+    {
+      "adjustment": "opportunities_only",
+      "statistic": "direct_minus_original",
+      "estimate": -0.9954772569848349,
+      "lower": -2.3466604209161774,
+      "upper": 0.30066627322711165
+    }
+  ],
+  "peak_sharing": {
+    "h": {
+      "matched_positions": 52023,
+      "jointly_marked": 779,
+      "same_peak_in_each_mark": 769,
+      "median_ac_width_bp": 6408.5,
+      "n_peaks": 7764,
+      "maxima_spanning_over_250_bp": 807
+    },
+    "m": {
+      "matched_positions": 75487,
+      "jointly_marked": 3346,
+      "same_peak_in_each_mark": 3309,
+      "median_ac_width_bp": 6356.5,
+      "n_peaks": 15310,
+      "maxima_spanning_over_250_bp": 696
+    },
+    "localized": {
+      "counts": {
+        "ERV": {
+          "human": 194,
+          "mouse": 523,
+          "both": 21
+        },
+        "control": {
+          "human": 115,
+          "mouse": 445,
+          "both": 11
+        }
+      },
+      "estimates": {
+        "ERV": {
+          "per_1000": 0.7131539121778292,
+          "lower": -0.09616132294720359,
+          "upper": 1.5303775387175524
+        },
+        "control": {
+          "per_1000": 0.17180959847560495,
+          "lower": -0.4284832049638191,
+          "upper": 0.796477033807878
+        },
+        "direct": {
+          "per_1000": 0.5413443137022242,
+          "lower": -0.45488671571501255,
+          "upper": 1.5388702267208323
+        },
+        "preference": {
+          "per_1000": 0.9552950411596282,
+          "lower": -0.25145101824544,
+          "upper": 2.1496953005580766
+        }
+      }
+    }
+  }
+}

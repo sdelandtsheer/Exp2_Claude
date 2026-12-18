@@ -1,0 +1,15 @@
+{
+  "status": "PROVISIONAL_EXCESS",
+  "worker_return": 0,
+  "termination": "Worker returned normally",
+  "claim": "The conditional screen suggests excess co-occurrence of chromatin-marked ERV neighborhoods.",
+  "benchmark": true,
+  "expanded": true,
+  "outgroups": true,
+  "release": "internal analysis only",
+  "independent_origin": "unresolved",
+  "utc": "2026-12-18T10:59:51.373450+00:00",
+  "changed_inputs": [],
+  "specificity": "unresolved",
+  "external_check": "complete"
+}
