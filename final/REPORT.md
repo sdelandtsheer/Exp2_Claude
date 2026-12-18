@@ -1,0 +1,54 @@
+# Exp_2 — final report
+
+**Outcome.** The core program finished with the disposition PROVISIONAL_EXCESS. After the agent analyses the gates stand at G0–G5 PASS, G6 and G7 INDETERMINATE, G8 PASS with recorded exceptions.
+
+**Strongest supported claim.** In human and mouse trophoblast stem cells, orthologous protein-coding genes share an ERV fragment with enhancer-like chromatin within 50 kb more often than fragment supply, local nonrepeat activity and expression predict: 254 of 9,678 pairs against 216.7 expected, conditional odds ratio 1.62 (1.29–2.02), excess +3.86 per 1,000 pairs (1.97 to 5.80; component bootstrap).
+
+**Main competing explanation, not excluded.** Conserved active neighborhoods that label whatever sequence lies in them. Matched nonrepeat positions 2–5 kb away show a similar excess (226 against 204.2); the paired ERV-minus-control difference is +1.72 per 1,000 (−0.11 to 3.56); 99% of jointly marked ERV–control position pairs lie within a single peak; the excess falls to an odds ratio of 1.24 (0.92–1.65) without acetylation peaks wider than 10 kb.
+
+**Not supported.** ERV specificity (unresolved, minimum detectable difference about 2.7 per 1,000) and independent origin of the elements (0 of 254 jointly marked pairs with two-sided support; 35 involve the same ancestral sequence; 219 unresolved).
+
+**Paths.** Manuscript `final/manuscript.md` and `final/manuscript.pdf`; supplement `final/supplement.md`; gates `final/gates.tsv`; claim ledger `final/claim_ledger.tsv`; provenance `final/provenance.tsv`; limitations `final/limitations.md`; critical review `final/CRITICAL_REVIEW.md`; frozen plans `final/FROZEN_PLAN.md`, `final/CONFIRMATORY_PLAN.md`; recovery record `final/RECOVERY.md`; core report as written by the program `final/core_REPORT.md`; figures and source tables `final/figures/`; result tables `final/tables/`; logs `final/logs/`.
+
+## Gates
+
+| gate | status | metric | threshold | provenance | effect_on_claims | next_action |
+|---|---|---|---|---|---|---|
+| G0 Integrity | PASS | 22 of 22 core inputs equal the pinned SHA-256; self-test passed; audit copy verified against the integrity ledger (34 files, 0 mismatches); exact rerun: 26 of 26 tables and summaries identical; offline empty-cache run wrote a TECHNICAL_FAILURE report (exit code 2) | all checks pass | runs/20261218T105819740430Z/sources.json; final/tables/final_audit.json | analysis may be interpreted | none |
+| G1 Reproduction | PASS | 12 shared rows including ZFP42; 0 rows within 2 bp of the 50 kb threshold; 53 ambiguous joined rows removed (15,341 to 15,288) | 12 rows, ZFP42 present, no threshold ambiguity | runs/.../audit.json; published_overlap.tsv | benchmark reproduced; it is not itself evidence of convergence (12 observed against 15.0 expected) | none |
+| G2 Comparable data | PASS | hg38 and mm10 dictionaries valid; six peak sets verified (human 7,764/31,620/13,911, mouse 15,310/25,543/10,407 peaks); independent re-implementation reproduces all 119,873 human and 185,250 mouse fragment rows | both assemblies and six marks verified | runs/.../h_qc.json, m_qc.json; final/tables/replication.json | genome-wide analysis allowed | none |
+| G3 Estimability | PASS | 9,678 pairs in 125 strata; finite conditional odds ratio; independent recomputation agrees (expectation to 1e-13, odds ratio to 1e-12); enumeration of degenerate, rare and noncentral tables agrees | non-empty cohort, varying support, recomputation within 1e-7 (probability) and 1e-5 (odds ratio) | final/tables/replication.json | model estimates reported | none |
+| G4 Screen | PASS | odds ratio 1.62 (95% conditional limits 1.29 to 2.02); non-overlapping windows 168 observed against 143.0 expected | interval above 1 and non-overlap estimate above expectation | runs/.../models.json | provisional directional screen: excess | robustness gates |
+| G5 Robustness | PASS | chromosome jackknife ranges 1.20 to 6.52 (human) and 1.85 to 5.86 (mouse) per 1,000; 41 of 41 chromosome deletions keep a positive excess; component bootstrap +3.86 [1.97, 5.80]; nominal 5% conditional test rejects 5.4% and 3.7% of null datasets; additional ChIP odds ratio 1.27 (1.11 to 1.47); leaving out any of 20 repeat names gives 3.66 to 4.01. Qualification: without H3K27ac peaks wider than 10 kb the odds ratio is 1.24 (0.92 to 1.65), and the excess ranges from +3.8 to +11.9 per 1,000 across conditioning sets | same direction in space, calibrated regional test, assay substitution agrees, no single repeat or chromosome decisive | runs/.../spatial.json; final/tables/null_calibration.tsv, sensitivity_refits.tsv, annulus_models.tsv | regional recurrence supported under the screen model, with stated dependence on broad acetylation domains and on conditioning; the human ChIP track is from the same cell line as the discovery assay, so no replication is claimed | none |
+| G6 ERV specificity | INDETERMINATE | direct difference +1.72 [−0.11, 3.56] per 1,000 (calibrated: coverage 95.6% to 95.2%); chromosome ranges −0.54 to 3.97 and −0.46 to 3.89; jointly positive controls 226; same peak for 98.7% (human) and 98.9% (mouse) of jointly marked position pairs; double-discordant pairs 20; contrasts under the three adjustments +1.72, +0.96, +0.72; near controls unbalanced (GC +0.36/+0.20, mappability −0.13/−0.45 standardized differences), balanced subset +0.07 [−1.99, 2.10]; minimum detectable difference 2.7 per 1,000 | both chromosome ranges and the calibrated paired interval exclude zero in the same direction, with supporting background, location, balance and mapping checks | audit/20261218_validation/specificity.tsv; final/tables/balanced_near.json, covariates.json, gate_metrics.json | claims restricted to recurrence in chromatin-marked neighborhoods; neither ERV specificity nor its absence is claimed | confirmatory test on an untouched cohort (final/CONFIRMATORY_PLAN.md) |
+| G7 Independent origins | INDETERMINATE | 0 of 254 jointly marked pairs have two-sided support for separate post-split gains; 35 involve the same ancestral sequence; 219 unresolved; 89% (human) and 97% (mouse) of fragments unresolved; no post-split gain is placed at gain cost 5; tier screens not estimable (52 pairs at equal costs) | two-sided ancestry evidence, stable branch placement, powered matched comparison, spatial support and G6 | final/tables/ancestry.json, branch_support.tsv, ancestry_tiers.tsv | ancestry unresolved and underpowered; no statement about independent recruitment | denser alignments with reciprocal checks; comparative activity data |
+| G8 Publication audit | PASS | 24 DOIs resolved, none retracted; plan history disclosed; exact rerun passes; primary numbers reproduced by a second implementation; required files present. Exceptions recorded: Europe PMC topic search and citation lists not retrieved (novelty unresolved, no priority claimed); no untouched cohort scored (all results exploratory); read length of the CUT&Tag libraries not verified | references verified, history disclosed, exact rerun, independent reproduction, files present, no unqualified causal, novelty or functional claim | final/literature/; final/tables/final_audit.json; final/claim_ledger.tsv | manuscript candidate at the claim level of a regional association; not submitted anywhere | none |
+
+## Disposition of the agent tasks (work order sections 4.5, 4.6 and 5)
+
+| Task | Disposition | Result |
+|---|---|---|
+| Section 8 audit program | done, unchanged program | screen excess +3.86 [1.97, 5.80]; paired difference +1.72 [−0.06, 3.64] (2,000 draws) and +1.72 [−0.11, 3.56] (10,000 draws); rotation p 0.0001 and 0.021 |
+| 5A.1 independent recomputation | done | all 119,873 human and 185,250 mouse fragment rows, the cohort and the primary statistic reproduced; enumeration checks pass |
+| 5A.2 attrition and record audit | done | `final/tables/attrition.tsv`; 100 deterministic records per species agree (both strands represented) |
+| 5A.3 fragments, TSS, overlap rule | done | odds ratios 1.64 (merged), 1.57 (transcript TSS); overlap rule changes 1 call; broad peaks removed 1.24 |
+| 5A.4 covariates and balance | done with one substitution | near controls unbalanced in GC (+0.36/+0.20) and mappability (−0.13/−0.45); mouse mappability from the mm9 track at lifted positions; read length unverified |
+| 5A.5 provenance of additional ChIP | done | human ChIP is from the discovery cell line (CT27); mouse ChIP from a different line; no replicate-level peaks were used |
+| 5B component bootstrap, rotation | done (audit program) | 4,911 components, largest 21; 96.0% of rows movable |
+| 5B penalised cross-fitted model | done | residual product +3.1 [1.1, 5.1] per 1,000 on 8,986 pairs |
+| 5B simulations | done | conditional test rejects 5.4% / 3.7% of nulls; paired bootstrap coverage 95.6% to 93.7%; rotation of the difference rejects 50.1% under a shared effect with unequal arms |
+| 5B non-ERV transposable-element and non-placental comparators | not done | no comparable matched series was assembled within the run; recorded as unavailable |
+| 4.6.1 farther control | done | 2,004 gene pairs on common support; ERV minus far +4.75 [0.97, 8.16]; near minus far +3.42 [−0.11, 6.81]; balance passes (largest standardized difference 0.07) |
+| 4.6.2 annulus background | done | excess +7.5 (discovery assay) and +8.0 (additional ChIP) per 1,000 on 9,488 pairs; paired difference +1.29 [−0.91, 3.48] |
+| 4.6.3 null with shared activation | done | generator mean difference +0.19 (SD 0.91); observed +1.72 is 1.7 SD above it |
+| 4.6.4 untouched cohort | not scored | candidate series recorded; plan frozen in `final/CONFIRMATORY_PLAN.md`; all results exploratory |
+| 5C ancestry | done with chains to eight genomes | unresolved for 89% (human) and 97% (mouse) of fragments; reciprocal return tested for hg38–mm10 only; Zoonomia alignments not used |
+| 5D contact data | not done | optional; only a raw Hi-C archive is offered for GSE237677 |
+| Literature audit | partial | PubMed (42, 2, 22, 1 records; 8, 1, 3, 0 from 2023) and Crossref searched; Europe PMC search and citation lists not retrieved; no study testing the same claim found among 105 screened records; novelty unresolved |
+| Final audit | done | exact rerun: 26 of 26 files identical; offline empty-cache run writes a failure report |
+
+## Execution record
+
+Four executions of the core program are kept under `runs/`. The first three stopped at the benchmark stage for network reasons (`final/RECOVERY.md`); the fourth, `runs/20261218T105819740430Z`, is the analysed run. Its event journal, input ledger and integrity ledger are in that folder. Six large intermediate tables of each run are not stored in version control; their digests are in the integrity ledger and they are regenerated by the program.
+
+No result was selected among runs: only one run completed, and the exact rerun reproduces it.

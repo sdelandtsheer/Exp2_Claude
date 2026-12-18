@@ -1,0 +1,16 @@
+# Limitations
+
+1. **Exploratory status.** The benchmark and the screen were seen before this run, and every later analysis responds to earlier results. No independent cohort was scored. All intervals and p-values are exploratory.
+2. **One cell line per species, one species pair.** The discovery peaks come from human CT27 and one mouse trophoblast stem cell line. The human ChIP track used as a second readout is from CT27 as well. Nothing here generalises to trophoblast in vivo or to other lineages.
+3. **Marks are a proxy.** H3K27ac with H3K4me1 and without H3K4me3 at a fragment midpoint is not a functional enhancer assay, and a missing peak is not evidence of inactivity.
+4. **Broad peaks.** The median H3K27ac peak is about 6.4 kb wide. Without peaks wider than 10 kb the odds ratio is 1.24 (0.92–1.65). The near control (2–5 kb) lies in the same peak as the ERV in 99% of jointly marked position pairs.
+5. **Model dependence.** The excess ranges from +3.8 to +11.9 per 1,000 pairs across conditioning sets. Expression may be a consequence of an active element, so conditioning on it may remove part of an effect; without it the odds ratio is 1.75.
+6. **Specificity is unresolved, not refuted.** The paired difference of +1.72 per 1,000 has an interval of −0.11 to 3.56; differences below about 2.7 per 1,000 could not be detected reliably. ERV and near-control positions differ in GC content and mappability; on balanced pairs the difference is +0.07 (−1.99 to 2.10) with 5,226 gene pairs.
+7. **Far controls sample a different geometry.** Calipers retained about one ERV in nine, close to start sites, and the far control usually lies on the other side of the gene start.
+8. **Mappability.** The human track is Umap 50-mer on hg38; the mouse track is CRG 50-mer on mm9 read at lifted positions. The read length of the CUT&Tag libraries was not verified. Window mappability is below 0.5 at 18% of mouse ERV positions, so young mouse elements are under-called.
+9. **Gene assignment.** Fragments are assigned to the nearest protein-coding start site; the true target may differ. No contact data were analysed.
+10. **Ancestry.** Calls rest on pairwise chains with strict flank criteria; 89% of human and 97% of mouse fragments are unresolved, placements change with the cost scenario, reciprocal return was tested only between hg38 and mm10, repeat annotations of the comparison genomes other than hg38 and mm10 were not used, and nested insertions were not resolved. Insertion age says nothing about when chromatin activity arose.
+11. **Dependence.** Components link genes whose windows overlap; longer-range dependence (for example 79% of annuli overlapping another gene's window) is only partly covered, although intervals with components linked at 200 kb were similar.
+12. **Literature.** Europe PMC and citation lists were not searched; novelty is unresolved and no priority is claimed. Apart from the closest prior study, cited papers were consulted at the level of abstract or bibliographic record (`final/bibliography.tsv`).
+13. **Comparators not run.** Matched non-ERV transposable elements, non-placental chromatin profiles and promoter contact analysis were not performed.
+14. **Declarations.** Authorship, funding and competing interests are unresolved; no ethics approval, data deposit or journal endorsement is claimed.

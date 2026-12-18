@@ -1,0 +1,152 @@
+{
+ "calipers": {
+  "dist": 5000,
+  "gc": 0.05,
+  "map": 0.05
+ },
+ "flow": {
+  "h": {
+   "with_near_control": 68412,
+   "candidate_nonrepeat_same_gene_callable": 65662,
+   "within_tss_caliper": 16197,
+   "within_gc_caliper": 10303,
+   "within_mappability_caliper": 7288,
+   "matched_without_replacement": 7288,
+   "erv_mappability_missing": 0
+  },
+  "m": {
+   "with_near_control": 120928,
+   "candidate_nonrepeat_same_gene_callable": 113017,
+   "within_tss_caliper": 33258,
+   "within_gc_caliper": 24467,
+   "within_mappability_caliper": 13027,
+   "matched_without_replacement": 13022,
+   "erv_mappability_missing": 319
+  }
+ },
+ "far_control": {
+  "gene_pairs": 2004,
+  "components": 1749,
+  "joint": {
+   "ERV": 15,
+   "near control": 12,
+   "far control": 13
+  },
+  "positives": {
+   "ERV": [
+    51,
+    189
+   ],
+   "near control": [
+    45,
+    192
+   ],
+   "far control": [
+    73,
+    253
+   ]
+  },
+  "ERV": {
+   "per_1000": 3.299428306468035,
+   "interval": [
+    0.7112533904234843,
+    5.514248001717657
+   ]
+  },
+  "near control": {
+   "per_1000": 1.9652189903857582,
+   "interval": [
+    -0.28867847780052036,
+    4.245557954614603
+   ]
+  },
+  "far control": {
+   "per_1000": -1.4520677853266966,
+   "interval": [
+    -3.923187563757734,
+    1.0454207077028972
+   ]
+  },
+  "ERV minus near control": {
+   "per_1000": 1.334209316082277,
+   "interval": [
+    -1.4843579500790602,
+    3.8685493878478425
+   ]
+  },
+  "ERV minus far control": {
+   "per_1000": 4.751496091794731,
+   "interval": [
+    0.9672542586177314,
+    8.158654371773137
+   ]
+  },
+  "near minus far control": {
+   "per_1000": 3.417286775712455,
+   "interval": [
+    -0.11471867254839296,
+    6.814778852007984
+   ]
+  },
+  "max_abs_std_diff_far": 0.0716440229516737,
+  "balance_passes": true
+ },
+ "annulus": {
+  "cohort": 9678,
+  "callable_both_assays": 9488,
+  "share_of_gene_annuli_overlapping_another_cohort_window": 0.7875594131018806
+ },
+ "crossfit": {
+  "pairs": 8986,
+  "covariates": [
+   "log fragments",
+   "log(1 + nonrepeat points)",
+   "expression",
+   "log(1 + annulus density)",
+   "log ERV bases",
+   "mean divergence",
+   "mean GC",
+   "mean mappability",
+   "log gene density"
+  ],
+  "folds": [
+   1729,
+   1834,
+   1746,
+   1888,
+   1789
+  ],
+  "residual_product_per_1000": 3.1000298646868445,
+  "interval": [
+   1.1205064057305014,
+   5.108091915715361
+  ],
+  "stratified_excess_same_pairs": 3.743536014633831,
+  "calibration": [
+   {
+    "species": "h",
+    "by": "opportunity",
+    "max_abs_gap": 0.0016063737333117528,
+    "groups": 3
+   },
+   {
+    "species": "h",
+    "by": "chromosome",
+    "max_abs_gap": 0.02962049184475085,
+    "groups": 22
+   },
+   {
+    "species": "m",
+    "by": "opportunity",
+    "max_abs_gap": 0.007275325027321727,
+    "groups": 3
+   },
+   {
+    "species": "m",
+    "by": "chromosome",
+    "max_abs_gap": 0.04330242352779848,
+    "groups": 19
+   }
+  ]
+ }
+}

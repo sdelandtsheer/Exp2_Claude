@@ -1,0 +1,142 @@
+{
+  "hrna": {
+    "key": "hrna",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/hTSC_RNA_RPKM.txt.gz",
+    "access": "2026-12-18T10:52:47.452032+00:00",
+    "attempts": [],
+    "status": "verified",
+    "bytes": 2304904,
+    "sha256": "2cb33a1d48c556748bbc96ec39caff70da7b20099e2b336e4aeb0028441ff149",
+    "matches_initial_snapshot": true
+  },
+  "mrna": {
+    "key": "mrna",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/mTSC_RNA_RPKM.txt.gz",
+    "access": "2026-12-18T10:52:47.689920+00:00",
+    "attempts": [],
+    "status": "verified",
+    "bytes": 1272485,
+    "sha256": "b2acf15bb8927f72643796faa8598a85b720db4fa905636393b0e08bac234799",
+    "matches_initial_snapshot": true
+  },
+  "orth": {
+    "key": "orth",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/orthologous_genes.txt.gz",
+    "access": "2026-12-18T10:52:47.693915+00:00",
+    "attempts": [],
+    "status": "verified",
+    "bytes": 2101530,
+    "sha256": "ac42af90259d8ee4e4f28d2c42d7386b71bab5251670081fb8e6a1b79ca1689a",
+    "matches_initial_snapshot": true
+  },
+  "human": {
+    "key": "human",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Annotations/H3K27ac_TEs.bed",
+    "access": "2026-12-18T10:52:47.699461+00:00",
+    "attempts": [],
+    "status": "verified",
+    "bytes": 53626,
+    "sha256": "5c17b9da945446b20dffd1a057b891bc752e03c62645941b4732e11e5407080b",
+    "matches_initial_snapshot": true
+  },
+  "mouse": {
+    "key": "mouse",
+    "url": "https://raw.githubusercontent.com/MBrancoLab/Frost_2022_hTroph/main/Comparative_analysis/mTSC_H3K27ac_TEs.bed",
+    "access": "2026-12-18T10:52:47.699946+00:00",
+    "attempts": [],
+    "status": "verified",
+    "bytes": 23762,
+    "sha256": "7c928768131fd2c7f9ae317b8a1924307e155fcdf524b7e3b11152a08bd2696b",
+    "matches_initial_snapshot": true
+  },
+  "hsizes": {
+    "key": "hsizes",
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.chrom.sizes",
+    "access": "2026-12-18T10:52:48.974784+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.chrom.sizes",
+    "bytes": 11672,
+    "sha256": "e1d9152418038457a959e949d99c9caf7ae3e4f87cfbb4ffe7d8b9a54ba1202b",
+    "matches_initial_snapshot": true
+  },
+  "hgtf": {
+    "key": "hgtf",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.annotation.gtf.gz",
+    "access": "2026-12-18T10:52:50.398376+00:00",
+    "attempts": [
+      "[Errno 104] Connection reset by peer"
+    ],
+    "status": "verified",
+    "resolved": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.annotation.gtf.gz",
+    "bytes": 46556621,
+    "sha256": "22020df0d3356e965868f4b193e89fa13e838b950a574349f7fcd461ac01c050",
+    "matches_initial_snapshot": true
+  },
+  "hH3K27ac": {
+    "key": "hH3K27ac",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K27ac_peaks.bed.gz",
+    "access": "2026-12-18T10:53:07.112328+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K27ac_peaks.bed.gz",
+    "bytes": 178179,
+    "sha256": "13ae1397ffbb56381bb96dc355118da81d547c66a326e76e084bd0eda5a55802",
+    "matches_initial_snapshot": true
+  },
+  "hH3K4me1": {
+    "key": "hH3K4me1",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K4me1_peaks.bed.gz",
+    "access": "2026-12-18T10:53:07.669445+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K4me1_peaks.bed.gz",
+    "bytes": 724304,
+    "sha256": "97ff200b94277bc270d212289722f71cdcc9467c641e27f65a35d301719eb77c",
+    "matches_initial_snapshot": true
+  },
+  "hH3K4me3": {
+    "key": "hH3K4me3",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K4me3_peaks.bed.gz",
+    "access": "2026-12-18T10:53:07.906844+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K4me3_peaks.bed.gz",
+    "bytes": 327242,
+    "sha256": "74bf13c3e40e53f4f64757f27678c12041ed62cb0132566480a8a53711c66e45",
+    "matches_initial_snapshot": true
+  },
+  "hrmsk": {
+    "key": "hrmsk",
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/rmsk.txt.gz",
+    "access": "2026-12-18T10:53:08.077268+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/rmsk.txt.gz",
+    "bytes": 155633856,
+    "sha256": "db60e6aa7ac175f8f5465cd01b48b550e67e1fb0fd828608d8343481867bb276",
+    "matches_initial_snapshot": true
+  },
+  "msizes": {
+    "key": "msizes",
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/mm10.chrom.sizes",
+    "access": "2026-12-18T10:53:25.403144+00:00",
+    "attempts": [],
+    "status": "verified",
+    "resolved": "https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/mm10.chrom.sizes",
+    "bytes": 1405,
+    "sha256": "55463d59f400b2c8260d100f4b521800ee773fa9711fe3f6dad9c7887db2574f",
+    "matches_initial_snapshot": true
+  },
+  "mgtf": {
+    "key": "mgtf",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M25/gencode.vM25.annotation.gtf.gz",
+    "access": "2026-12-18T10:53:25.917107+00:00",
+    "attempts": [
+      "HTTP Error 502: Bad Gateway",
+      "HTTP Error 502: Bad Gateway"
+    ],
+    "status": "failed",
+    "reason": "mgtf unavailable after retries"
+  }
+}

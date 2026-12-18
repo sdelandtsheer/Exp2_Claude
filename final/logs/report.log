@@ -1,0 +1,10 @@
+563 registered values;                   gate        status
+          G0 Integrity          PASS
+       G1 Reproduction          PASS
+    G2 Comparable data          PASS
+       G3 Estimability          PASS
+             G4 Screen          PASS
+         G5 Robustness          PASS
+    G6 ERV specificity INDETERMINATE
+G7 Independent origins INDETERMINATE
+  G8 Publication audit          PASS

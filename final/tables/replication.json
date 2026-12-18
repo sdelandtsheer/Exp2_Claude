@@ -1,0 +1,138 @@
+{
+ "enumeration": {
+  "degenerate": {
+   "observed": 0,
+   "support": [
+    0,
+    0
+   ],
+   "max_tail_difference": 0.0,
+   "OR_enumerated": null,
+   "OR_model": null,
+   "OR_difference": null
+  },
+  "rare": {
+   "observed": 1,
+   "support": [
+    0,
+    3
+   ],
+   "max_tail_difference": 1.1102230246251565e-16,
+   "OR_enumerated": 2.6305342250377253,
+   "OR_model": 2.6305342250377253,
+   "OR_difference": 0.0
+  },
+  "noncentral": {
+   "observed": 9,
+   "support": [
+    0,
+    10
+   ],
+   "max_tail_difference": 1.1102230246251565e-16,
+   "OR_enumerated": 17.22563399683411,
+   "OR_model": 17.225633996834148,
+   "OR_difference": 3.907985046680551e-14
+  },
+  "central": {
+   "observed": 3,
+   "support": [
+    0,
+    7
+   ],
+   "max_tail_difference": 1.1102230246251565e-16,
+   "OR_enumerated": 0.6116358394813112,
+   "OR_model": 0.6116358394813107,
+   "OR_difference": 4.440892098500626e-16
+  }
+ },
+ "h_fragments": {
+  "independent": 119873,
+  "core": 119873,
+  "identical": true,
+  "rmsk_rows": 5006091,
+  "erv_class_rows": 317347,
+  "erv_ge100": 271937,
+  "assigned": 119873,
+  "within_50kb": 83606,
+  "active": 2644,
+  "ac_peaks_dropped": 0
+ },
+ "h_audit_100": {
+  "records": 100,
+  "agree": 100,
+  "strands": {
+   "+": 54,
+   "-": 46
+  }
+ },
+ "m_fragments": {
+  "independent": 185250,
+  "core": 185250,
+  "identical": true,
+  "rmsk_rows": 4670747,
+  "erv_class_rows": 450674,
+  "erv_ge100": 361394,
+  "assigned": 185250,
+  "within_50kb": 138176,
+  "active": 9109,
+  "ac_peaks_dropped": 0
+ },
+ "m_audit_100": {
+  "records": 100,
+  "agree": 100,
+  "strands": {
+   "+": 52,
+   "-": 48
+  }
+ },
+ "cohort": {
+  "independent_rows": 9678,
+  "core_rows": 9678,
+  "identical": true,
+  "fit": {
+   "N": 9678,
+   "H": 664,
+   "M": 1966,
+   "both": 254,
+   "expected": 216.66988936103493,
+   "strata": 125,
+   "p_enrich": 1.3111510599332169e-05,
+   "p_deplete": 0.9999920836295999,
+   "p_two": 2.6223021198664338e-05,
+   "OR": 1.6157269316183414,
+   "lo95": 1.2893164839244466,
+   "hi95": 2.0219813203134556,
+   "power_OR2": 0.9999790235771051,
+   "excess_per_1000": 3.8572133332263907
+  },
+  "sum_over_strata_expected": 216.66988936103493,
+  "sum_over_strata_both": 254,
+  "difference_expected": 2.842170943040401e-14,
+  "difference_p_enrich": 1.3332298589782687e-18,
+  "difference_OR": 1.3724577030416185e-12,
+  "difference_lo": 4.440892098500626e-16,
+  "difference_hi": 3.672617765460018e-13,
+  "difference_power": 0.0
+ },
+ "benchmark": {
+  "rows": 12,
+  "ZFP42": true,
+  "in_unambiguous_pairs": 12,
+  "in_primary_cohort": 11,
+  "jointly_marked_in_primary": 7,
+  "symbols": [
+   "BCAT1",
+   "HIGD1A",
+   "IGSF23",
+   "KCTD14",
+   "KRCC1",
+   "LY6E",
+   "MYOF",
+   "SLC44A3",
+   "SRGAP1",
+   "THRSP",
+   "TRIM27",
+   "ZFP42"
+  ]
+ }
+}

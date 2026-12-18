@@ -1,0 +1,97 @@
+{
+ "search_date": "2026-12-18",
+ "database": "PubMed",
+ "queries": {
+  "Q1": {
+   "query": "(endogenous retrovirus OR endogenous retroviral OR transposable element) AND (placenta OR trophoblast) AND (convergent OR parallel OR orthologous OR co-option)",
+   "n": 42,
+   "pmids": [
+    "36302021",
+    "39227137",
+    "28818736",
+    "42635834",
+    "38505259",
+    "28110749",
+    "42842653",
+    "41272456",
+    "22032925",
+    "42352360",
+    "37301654",
+    "23938756",
+    "19577618",
+    "42267589",
+    "15644441",
+    "30300353",
+    "18988732",
+    "32573687",
+    "29162694",
+    "22951118",
+    "23396136",
+    "34410386",
+    "18753792",
+    "14757826",
+    "23873343",
+    "15804956",
+    "25339103",
+    "19943933",
+    "24789792",
+    "14871062",
+    "26875564",
+    "23401540",
+    "34758315",
+    "15254254",
+    "16150157",
+    "23177091",
+    "25976174",
+    "25266889",
+    "29351742",
+    "6184488",
+    "21382324",
+    "1849106"
+   ]
+  },
+  "Q2": {
+   "query": "(ERV OR LTR) AND (trophoblast stem cell) AND (H3K27ac OR enhancer) AND (mouse OR rodent) AND (human OR primate)",
+   "n": 2,
+   "pmids": [
+    "39290630",
+    "23396136"
+   ]
+  },
+  "Q3": {
+   "query": "(transposable element OR repeat) AND (orthologous gene OR syntenic) AND (regulatory turnover OR independent recruitment OR convergent regulation)",
+   "n": 22,
+   "pmids": [
+    "35324310",
+    "41484368",
+    "35724645",
+    "40098207",
+    "10028291",
+    "34542406",
+    "23326591",
+    "23118857",
+    "33822053",
+    "20219939",
+    "16865240",
+    "24429298",
+    "27405765",
+    "27624129",
+    "33517449",
+    "21060858",
+    "22753055",
+    "41862801",
+    "12087405",
+    "20824096",
+    "17222062",
+    "24013500"
+   ]
+  },
+  "Q4": {
+   "query": "ZFP42 AND (trophoblast OR placenta) AND (LTR OR retrovirus)",
+   "n": 1,
+   "pmids": [
+    "27191592"
+   ]
+  }
+ }
+}

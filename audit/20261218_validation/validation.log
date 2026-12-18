@@ -1,0 +1,53 @@
+{
+  "screen": {
+    "audit": [
+      {
+        "observed": 254,
+        "expected": 216.66988936103493,
+        "p_upper": 1.311151059933216e-05
+      }
+    ],
+    "bootstrap": {
+      "components": 4911,
+      "max_size": 21,
+      "rows": 9678,
+      "excess_per_1000": 3.8572133332263907,
+      "low": 1.9736002976446452,
+      "high": 5.800993129670902
+    },
+    "rotations": {
+      "movable": 9287,
+      "coverage": 0.9595990907212234,
+      "p_two": 0.0001
+    }
+  },
+  "specificity": {
+    "audit": [
+      {
+        "observed": 239,
+        "expected": 201.47272372889077,
+        "p_upper": 5.023968063836035e-06
+      },
+      {
+        "observed": 226,
+        "expected": 204.23596868435772,
+        "p_upper": 0.0033940336901340635
+      }
+    ],
+    "bootstrap": {
+      "components": 4941,
+      "max_size": 15,
+      "rows": 9176,
+      "excess_per_1000": 1.7178776106655378,
+      "low": -0.05577075581055711,
+      "high": 3.6430248707032518
+    },
+    "rotations": {
+      "movable": 8785,
+      "coverage": 0.9573888404533566,
+      "p_two": 0.0206
+    }
+  },
+  "scipy_benchmark_or": 0.7907742439788233
+}
+Paired sensitivity audit complete. See specificity.json.

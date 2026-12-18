@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="450" viewBox="0 0 830 450">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#162e4a" font-size="15">
+<text x="16" y="25" font-size="18">Shared neighborhoods · observed / expected</text>
+<text x="16" y="65">main</text>
+<rect x="300" y="49" width="300.0504821118732" height="22" fill="#287c81"/>
+<text x="753" y="65">1.172</text>
+<text x="16" y="108">window25</text>
+<rect x="300" y="92" width="345.95569838657616" height="22" fill="#287c81"/>
+<text x="753" y="108">1.352</text>
+<text x="16" y="151">window100</text>
+<rect x="300" y="135" width="285.77089656628186" height="22" fill="#287c81"/>
+<text x="753" y="151">1.117</text>
+<text x="16" y="194">no expression conditioning</text>
+<rect x="300" y="178" width="309.2306374162981" height="22" fill="#287c81"/>
+<text x="753" y="194">1.208</text>
+<text x="16" y="237">ac without me1 requirement</text>
+<rect x="300" y="221" width="297.2685085591113" height="22" fill="#287c81"/>
+<text x="753" y="237">1.161</text>
+<text x="16" y="280">published families harmonized</text>
+<rect x="300" y="264" width="383.92857142857133" height="22" fill="#287c81"/>
+<text x="753" y="280">1.5</text>
+<text x="16" y="323">nonoverlap</text>
+<rect x="300" y="307" width="300.7476068995072" height="22" fill="#287c81"/>
+<text x="753" y="323">1.175</text>
+<text x="16" y="366">without ZFP42</text>
+<rect x="300" y="350" width="299.80676740231047" height="22" fill="#287c81"/>
+<text x="753" y="366">1.171</text>
+<path d="M555.952380952381 36 V402" stroke="#b0462b" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="16" y="432">Dashed line = null expectation. Counts, uncertainty and model definitions are in REPORT.md.</text>
+</g></svg>

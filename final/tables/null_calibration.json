@@ -1,0 +1,39 @@
+{
+ "seed": 20261216,
+ "n_sim": 1000,
+ "bootstrap_draws": 1000,
+ "rotations": 999,
+ "primary": {
+  "rows": 9678,
+  "components": 4911,
+  "largest": 21,
+  "block_sd": [
+   0.4639892578125,
+   0.5262451171875
+  ],
+  "movable": 0.9595990907212234,
+  "observed_excess": 3.8572133332263965
+ },
+ "matched": {
+  "rows": 9176,
+  "components": 4941,
+  "largest": 15,
+  "block_sd": [
+   0.4852294921875,
+   0.6126708984375
+  ],
+  "rho": 0.238775634765625,
+  "latent_correlation": 0.13442444399473588,
+  "observed_excess_either_arm": 3.824849427159597,
+  "movable": 0.9573888404533566,
+  "population_shared": {
+   "ERV": 2.721366723813059,
+   "control": 2.494511911834735,
+   "direct": 0.22685481197832402
+  },
+  "observed": {
+   "ERV": 4.089720604959593,
+   "control": 2.371842994294059
+  }
+ }
+}

@@ -1,0 +1,15 @@
+hg38-blacklist.v2.bed.gz	https://raw.githubusercontent.com/Boyle-Lab/Blacklist/master/lists/hg38-blacklist.v2.bed.gz	5867	c92e763af17271446194991e71917ac220593a5a3d40a06667be24178ef08cf2	2026-12-18T11:05:37Z
+mm10-blacklist.v2.bed.gz	https://raw.githubusercontent.com/Boyle-Lab/Blacklist/master/lists/mm10-blacklist.v2.bed.gz	30412	febafb843c6df492f9a9fc418f8796762ee899d9864330fb509ae2d38ddc0b46	2026-12-18T11:05:37Z
+mm9ToMm10.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/mm9/liftOver/mm9ToMm10.over.chain.gz	535855	3368aa2ad89cfdb2c4afa3ef7e8fda9eaa15a385ae92b0516a9f6d60f40aeafc	2026-12-18T11:05:37Z
+hg38ToMm10.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToMm10.over.chain.gz	72877108	5493fa0c90d5bf56ea64a2787ebafbc49f7fc33b682b6db17b6d3a4bcb939339	2026-12-18T11:05:40Z
+mm10ToHg38.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/liftOver/mm10ToHg38.over.chain.gz	70749762	78368ce28c5ccb0006b34889d652f4148b3900ac6805cd515d23b00c9773940e	2026-12-18T11:05:43Z
+hg38ToCalJac4.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToCalJac4.over.chain.gz	65687924	3df83f378885b45985561739069bf2dbed37238a1d4a8315d02e42f187472689	2026-12-18T11:05:46Z
+hg38ToCanFam3.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToCanFam3.over.chain.gz	93458212	7f9520c403d4ed763d424003f2962a046d8911e114f9f301bebfa2c0824643ef	2026-12-18T11:05:50Z
+mm10ToCanFam3.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/liftOver/mm10ToCanFam3.over.chain.gz	60789182	532a5756603b36b7636460e9aa99e6122bf0fe143e29b84666195b0847c159f4	2026-12-18T11:05:53Z
+mm10ToSpeTri2.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/liftOver/mm10ToSpeTri2.over.chain.gz	70610836	8b8278249b0e40176a72e82cadbd3c57c27dbf8256aae5cb0c78985964a108f1	2026-12-18T11:05:56Z
+hg38.2bit	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit	835393456	1f67aaa17a77b327738fe750ab37430a85dddf73c7d9189385ad1839259acec0	2026-12-18T11:06:22Z
+mm10.2bit	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/mm10.2bit	714784109	4de06ca0bfca5417ae3782c09cf2caf7afc97c190172f60dc07b783f1bc6f39d	2026-12-18T11:06:49Z
+hg38.k50.Umap.MultiTrackMappability.bw	https://hgdownload.soe.ucsc.edu/gbdb/hg38/hoffmanMappability/k50.Umap.MultiTrackMappability.bw	1331314604	9f02bb2f5ee681bc0ef0ad8aa5afbd0a94a44424c9082014a73d9f3609b2c4f9	2026-12-18T11:07:51Z
+mm10.k50.Umap.MultiTrackMappability.bw	https://hgdownload.soe.ucsc.edu/gbdb/mm10/hoffmanMappability/k50.Umap.MultiTrackMappability.bw	FAILED		2026-12-18T11:07:52Z
+DONE
+mm9.CrgMapabilityAlign50mer.bigWig	https://hgdownload.soe.ucsc.edu/goldenPath/mm9/encodeDCC/wgEncodeMapability/wgEncodeCrgMapabilityAlign50mer.bigWig	545153680	ea1fec5a286c83ea9fa3af027e442c33cf1ad15b77740caa97cf8cc7543831d0	2026-12-18T11:13:31Z

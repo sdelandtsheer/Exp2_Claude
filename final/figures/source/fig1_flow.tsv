@@ -1,0 +1,29 @@
+panel	label	n	level	step
+a	BioMart ortholog rows	78918		
+a	one-to-one ortholog pairs	16496		
+a	unambiguous joined pairs	15288		
+a	both genes autosomal, protein-coding	14740		
+a	"ERV fragment within 50 kb in both
+species (primary cohort)"	9678		
+a	marked ERV in both species	254		
+b	callable on both ChIP tracks	9669		
+b	near control (2–5 kb) in both species	9176		
+b	non-overlapping windows	5843		
+b	"GC- and mappability-balanced
+near pairs"	5226		
+b	near and far control (10–25 kb)	2004		
+b	short-gap outgroup subset	158		
+c		5006091	human fragments	RepeatMasker rows on autosomes
+c		317347	human fragments	LTR rows of ERV1, ERVK or ERVL
+c		271937	human fragments	at least 100 bp
+c		119873	human fragments	assigned to a unique nearest coding TSS (<100 kb, >2 kb from any start)
+c		83606	human fragments	within 50 kb
+c		68412	human fragments	with a matched near control
+c		1917	human fragments	marked (H3K27ac and H3K4me1 without H3K4me3), within 50 kb
+c		4670747	mouse fragments	RepeatMasker rows on autosomes
+c		450674	mouse fragments	LTR rows of ERV1, ERVK or ERVL
+c		361394	mouse fragments	at least 100 bp
+c		185250	mouse fragments	assigned to a unique nearest coding TSS (<100 kb, >2 kb from any start)
+c		138176	mouse fragments	within 50 kb
+c		120928	mouse fragments	with a matched near control
+c		7275	mouse fragments	marked (H3K27ac and H3K4me1 without H3K4me3), within 50 kb

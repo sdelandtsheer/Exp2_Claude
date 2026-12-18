@@ -1,0 +1,22 @@
+{
+ "search_date": "2026-12-18",
+ "pubmed": {
+  "all_dates": {
+   "Q1": 42,
+   "Q2": 2,
+   "Q3": 22,
+   "Q4": 1
+  },
+  "from_2023": {
+   "Q1": 8,
+   "Q2": 1,
+   "Q3": 3,
+   "Q4": 0
+  }
+ },
+ "crossref": "20 highest-ranked records per query, with and without from_year=2023 (crossref_queries.json); bibliographic matching is loose, records were screened by title",
+ "europe_pmc": "topic search not executed: the composed REST address https://www.ebi.ac.uk/europepmc/webservices/rest/search could not be fetched in this session (request withheld pending an approval that the work order forbids asking for); Europe PMC records were used only to retrieve abstracts by identifier",
+ "citation_following": "citing-article lists of Frost 2023 and of the ENCODE paper not retrieved (same reason); the PubMed similar-article list of Frost 2023 (40 records) was screened instead",
+ "same_claim_found": false,
+ "novelty": "unresolved by the work order's rule because one of three databases and the citation lists were not searched"
+}

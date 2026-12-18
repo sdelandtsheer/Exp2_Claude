@@ -1,0 +1,36 @@
+level	step	n
+gene pairs	BioMart ortholog rows	78918
+gene pairs	one-to-one ortholog identifiers	16496
+gene pairs	joined expression rows (source multiplicity kept)	15341
+gene pairs	unambiguous joined pairs	15288
+gene pairs	both genes autosomal protein-coding in GENCODE v38 / M25	14740
+gene pairs	human gene has an eligible ERV fragment within 50 kb	10416
+gene pairs	mouse gene has an eligible ERV fragment within 50 kb	12133
+gene pairs	two-sided opportunity cohort (primary)	9678
+gene pairs	jointly marked (primary observed count)	254
+gene pairs	matched near control in both species	9176
+gene pairs	callable on both additional ChIP tracks	9669
+gene pairs	non-overlapping 50 kb windows (deterministic thinning)	5843
+gene pairs	two-sided short-gap eligibility	158
+human fragments	RepeatMasker rows on autosomes	5006091
+human fragments	LTR rows of ERV1, ERVK or ERVL	317347
+human fragments	at least 100 bp	271937
+human fragments	assigned to a unique nearest coding TSS (<100 kb, >2 kb from any start)	119873
+human fragments	within 50 kb	83606
+human fragments	in a cohort gene	62700
+human fragments	with a matched near control	68412
+human fragments	marked (H3K27ac and H3K4me1 without H3K4me3), within 50 kb	1917
+human fragments	outgroup screen: aligned_midpoint	50638
+human fragments	outgroup screen: unresolved	31870
+human fragments	outgroup screen: short_gap_candidate	1098
+mouse fragments	RepeatMasker rows on autosomes	4670747
+mouse fragments	LTR rows of ERV1, ERVK or ERVL	450674
+mouse fragments	at least 100 bp	361394
+mouse fragments	assigned to a unique nearest coding TSS (<100 kb, >2 kb from any start)	185250
+mouse fragments	within 50 kb	138176
+mouse fragments	in a cohort gene	83266
+mouse fragments	with a matched near control	120928
+mouse fragments	marked (H3K27ac and H3K4me1 without H3K4me3), within 50 kb	7275
+mouse fragments	outgroup screen: unresolved	109311
+mouse fragments	outgroup screen: aligned_midpoint	25644
+mouse fragments	outgroup screen: short_gap_candidate	3221

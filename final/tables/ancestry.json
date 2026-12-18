@@ -1,0 +1,40 @@
+{
+ "joint_pairs": 254,
+ "same_sequence": 35,
+ "categories": {
+  "gain1": {
+   "unresolved": 219,
+   "same ancestral sequence": 35
+  },
+  "gain2": {
+   "unresolved": 219,
+   "same ancestral sequence": 35
+  },
+  "gain5": {
+   "unresolved": 219,
+   "same ancestral sequence": 35
+  },
+  "precise_loss_costly": {
+   "unresolved": 219,
+   "same ancestral sequence": 35
+  }
+ },
+ "targets": {
+  "h": {
+   "close": "rheMac10",
+   "deep": "calJac4",
+   "other": "mm10",
+   "out": "canFam3"
+  },
+  "m": {
+   "close": "rn6",
+   "deep": "speTri2",
+   "other": "hg38",
+   "out": "canFam3"
+  }
+ },
+ "fragments": {
+  "h": 83606,
+  "m": 138176
+ }
+}

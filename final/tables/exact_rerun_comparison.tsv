@@ -1,0 +1,27 @@
+file	rows	max_abs_numeric_difference	text_columns_identical	passes
+audit.json		0.0	True	True
+coincident.tsv	254.0	0.0	True	True
+contrast.json		0.0	True	True
+controls.json		0.0	True	True
+delete_chr.tsv	41.0	0.0	True	True
+double_discordant.tsv	20.0	0.0	True	True
+external.json		0.0	True	True
+external_flow.json		0.0	True	True
+external_pairs.tsv	9669.0	0.0	True	True
+flank_cohort.tsv	158.0	0.0	True	True
+flank_model.json		0.0	True	True
+h_distal_erv.tsv	119873.0	0.0	True	True
+h_matches.tsv	68412.0	0.0	True	True
+h_outgroup.tsv	83606.0	0.0	True	True
+h_qc.json		0.0	True	True
+leave_repeat.tsv	20.0	0.0	True	True
+m_distal_erv.tsv	185250.0	0.0	True	True
+m_matches.tsv	120928.0	0.0	True	True
+m_outgroup.tsv	138176.0	0.0	True	True
+m_qc.json		0.0	True	True
+models.json		0.0	True	True
+opportunities.tsv	9678.0	0.0	True	True
+published_overlap.tsv	12.0	0.0	True	True
+spatial.json		0.0	True	True
+strata.tsv	125.0	0.0	True	True
+unique_pairs.tsv	15288.0	0.0	True	True

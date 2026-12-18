@@ -1,0 +1,3 @@
+{"time": "2026-12-18T11:36:02.763159+00:00", "stage": "self_test", "status": "complete", "detail": "Boundary and conditional probability checks passed"}
+{"time": "2026-12-18T11:36:02.763251+00:00", "stage": "benchmark", "status": "started", "detail": ""}
+{"time": "2026-12-18T11:36:02.772127+00:00", "stage": "benchmark", "status": "failed", "detail": "Uncached input in offline run"}
