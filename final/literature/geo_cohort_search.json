@@ -1,0 +1,1847 @@
+{
+ "search_date": "2026-12-18",
+ "datasets_used": [
+  {
+   "accession": "GSE200761",
+   "title": "Regulation of human trophoblast gene expression by endogenous retroviruses [CUT&TAG]",
+   "organism": [
+    "Homo sapiens",
+    "Mus musculus"
+   ],
+   "pubmed": [],
+   "relations": [
+    "SubSeries of: GSE200763",
+    "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA826507"
+   ],
+   "n_samples": 19,
+   "design": "CUT&Tag for histone modifications and transcription factors in mouse and human trophoblast stem cells, and in vitro differentiated extravilous trophoblast.",
+   "series_files": [
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_EVT_CutTag_H3K27ac_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_RAW.tar",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K27ac_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K4me1_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_H3K4me3_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_JunD_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_hTSC_CutTag_cJun_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_mTSC_CutTag_H3K27ac_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_mTSC_CutTag_H3K4me1_peaks.bed.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200761/suppl/GSE200761_mTSC_CutTag_H3K4me3_peaks.bed.gz"
+   ],
+   "samples": [
+    {
+     "gsm": "GSM6043310",
+     "title": "EVT, CUT&Tag, H3K27ac",
+     "source": "hTSC BTS5",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC BTS5",
+      "cell type": "Extravilous trophoblast differentiatied from hTSCs",
+      "treatment": "EVT differentiation",
+      "antibody": "anti-H3K27ac (Active Motif 39034)"
+     }
+    },
+    {
+     "gsm": "GSM6043311",
+     "title": "EVT, CUT&Tag, IgG",
+     "source": "hTSC BTS5",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC BTS5",
+      "cell type": "Extravilous trophoblast differentiatied from hTSCs",
+      "treatment": "EVT differentiation",
+      "antibody": "Rabbit IgG (Santa Cruz sc-2027)"
+     }
+    },
+    {
+     "gsm": "GSM6043312",
+     "title": "hTSC, CUT&Tag, cJun",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-cJun (Cell Signalling 60A8)"
+     }
+    },
+    {
+     "gsm": "GSM6043313",
+     "title": "hTSC, CUT&Tag, H3K27ac, rep 1",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-H3K27ac (Diagenode C15410196)"
+     }
+    },
+    {
+     "gsm": "GSM6043314",
+     "title": "hTSC, CUT&Tag, H3K27ac, rep 2",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-H3K27ac (Active Motif 39034)"
+     }
+    },
+    {
+     "gsm": "GSM6043315",
+     "title": "hTSC, CUT&Tag, H3K4me1, rep 1",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-H3K4me1 (Abcam ab8895)"
+     }
+    },
+    {
+     "gsm": "GSM6043316",
+     "title": "hTSC, CUT&Tag, H3K4me1, rep 2",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-H3K4me1 (Abcam ab8895)"
+     }
+    },
+    {
+     "gsm": "GSM6043317",
+     "title": "hTSC, CUT&Tag, H3K4me3, rep 1",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-H3K4me3 (Diagenode C15410003)"
+     }
+    },
+    {
+     "gsm": "GSM6043318",
+     "title": "hTSC, CUT&Tag, H3K4me3, rep 2",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-H3K4me3 (Diagenode C15410003)"
+     }
+    },
+    {
+     "gsm": "GSM6043319",
+     "title": "hTSC, CUT&Tag, IgG",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "Rabbit IgG (Santa Cruz sc-2027)"
+     }
+    },
+    {
+     "gsm": "GSM6043320",
+     "title": "hTSC, CUT&Tag, JunD",
+     "source": "hTSC CT27",
+     "strategy": "OTHER",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "hTSC CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "anti-JunD (Cell Signalling D17G2)"
+     }
+    },
+    {
+     "gsm": "GSM6043321",
+     "title": "mTSC, CUT&Tag, H3K27ac, rep 1",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "anti-H3K27ac (Abcam ab4729)"
+     }
+    },
+    {
+     "gsm": "GSM6043322",
+     "title": "mTSC, CUT&Tag, H3K27ac, rep 2",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "anti-H3K27ac (Abcam ab4729)"
+     }
+    },
+    {
+     "gsm": "GSM6043323",
+     "title": "mTSC, CUT&Tag, H3K4me1, rep 1",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "anti-H3K4me1 (Abcam ab8895)"
+     }
+    },
+    {
+     "gsm": "GSM6043324",
+     "title": "mTSC, CUT&Tag, H3K4me1, rep 2",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "anti-H3K4me1 (Abcam ab8895)"
+     }
+    },
+    {
+     "gsm": "GSM6043325",
+     "title": "mTSC, CUT&Tag, H3K4me3, rep 1",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "anti-H3K4me3 (Abcam ab8580)"
+     }
+    },
+    {
+     "gsm": "GSM6043326",
+     "title": "mTSC, CUT&Tag, H3K4me3, rep 2",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "anti-H3K4me3 (Abcam ab8580)"
+     }
+    },
+    {
+     "gsm": "GSM6043327",
+     "title": "mTSC, CUT&Tag, IgG, rep 1",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "Rabbit IgG (Santa Cruz sc-3888)"
+     }
+    },
+    {
+     "gsm": "GSM6043328",
+     "title": "mTSC, CUT&Tag, IgG, rep 2",
+     "source": "mTSC EGFP",
+     "strategy": "OTHER",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "cell line": "mTSC EGFP",
+      "cell type": "Mouse trophoblast stem cells",
+      "antibody": "Rabbit IgG (Santa Cruz sc-3888)"
+     }
+    }
+   ]
+  },
+  {
+   "accession": "GSE208361",
+   "title": "Unraveling the role of human TSC-specific TFs [ChIP-Seq]",
+   "organism": [
+    "Homo sapiens"
+   ],
+   "pubmed": [
+    "36951126",
+    "38346993"
+   ],
+   "relations": [
+    "SubSeries of: GSE208539",
+    "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA859682"
+   ],
+   "n_samples": 15,
+   "design": "ChIP-seq were performed for 6 transcription factors (EP300, FOS, GATA2, MAFK, TEAD4, and TFAP2C) in human trophoblast stem (TS) cells. Input was sequenced for a control.",
+   "series_files": [
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208361/suppl/GSE208361_hTSC.EP300.peak.txt.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208361/suppl/GSE208361_hTSC.FOS.peak.txt.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208361/suppl/GSE208361_hTSC.GATA2.peak.txt.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208361/suppl/GSE208361_hTSC.MAFK.peak.txt.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208361/suppl/GSE208361_hTSC.TEAD4.peak.txt.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208361/suppl/GSE208361_hTSC.TFAP2C.peak.txt.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208361/suppl/GSE208361_hTSC_H3K27AC.peak.txt.gz"
+   ],
+   "samples": [
+    {
+     "gsm": "GSM6341893",
+     "title": "hTSC, EP300, ChIPseq, rep1",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "EP300"
+     }
+    },
+    {
+     "gsm": "GSM6341894",
+     "title": "hTSC, EP300, ChIPseq, rep2",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "EP300"
+     }
+    },
+    {
+     "gsm": "GSM6341895",
+     "title": "hTSC, FOS, ChIPseq",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "FOS"
+     }
+    },
+    {
+     "gsm": "GSM6341896",
+     "title": "hTSC, GATA2, ChIPseq, rep1",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "GATA2"
+     }
+    },
+    {
+     "gsm": "GSM6341897",
+     "title": "hTSC, GATA2, ChIPseq, rep2",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "GATA2"
+     }
+    },
+    {
+     "gsm": "GSM6341898",
+     "title": "hTSC, MAFK, ChIPseq, rep1",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "MAFK"
+     }
+    },
+    {
+     "gsm": "GSM6341899",
+     "title": "hTSC, MAFK, ChIPseq, rep2",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "MAFK"
+     }
+    },
+    {
+     "gsm": "GSM6341900",
+     "title": "hTSC, TEAD4, ChIPseq, rep1",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "TEAD4"
+     }
+    },
+    {
+     "gsm": "GSM6341901",
+     "title": "hTSC, TEAD4, ChIPseq, rep2",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "TEAD4"
+     }
+    },
+    {
+     "gsm": "GSM6341902",
+     "title": "hTSC, TFAP2C, ChIPseq, rep1",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "TFAP2C"
+     }
+    },
+    {
+     "gsm": "GSM6341903",
+     "title": "hTSC, TFAP2C, ChIPseq, rep2",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "TFAP2C"
+     }
+    },
+    {
+     "gsm": "GSM6341904",
+     "title": "hTSC, Input, rep1",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "Input"
+     }
+    },
+    {
+     "gsm": "GSM6341905",
+     "title": "hTSC, Input, rep2",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "Input"
+     }
+    },
+    {
+     "gsm": "GSM7036266",
+     "title": "hTSC, H3K27ac, ChIPseq, rep1",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "H3K27ac"
+     }
+    },
+    {
+     "gsm": "GSM7036267",
+     "title": "hTSC, H3K27ac, ChIPseq, rep2",
+     "source": "Placenta",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina HiSeq 2500",
+     "characteristics": {
+      "tissue": "Placenta",
+      "cell line": "CT27",
+      "cell type": "Human trophoblast stem cells",
+      "antibody": "H3K27ac"
+     }
+    }
+   ]
+  },
+  {
+   "accession": "GSE237677",
+   "title": "Global Epigenome and Transcriptome Maps of Human Trophoblast Cell Lineage Development [Hi-C]",
+   "organism": [
+    "Homo sapiens"
+   ],
+   "pubmed": [],
+   "relations": [
+    "SubSeries of: GSE204722",
+    "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA996158"
+   ],
+   "n_samples": 12,
+   "design": "Hi-C on stem state and extravillous trophoblast cells from cell line CT27 and CT29",
+   "series_files": [
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE237nnn/GSE237677/suppl/GSE237677_RAW.tar"
+   ],
+   "samples": [
+    {
+     "gsm": "GSM7635694",
+     "title": "CT27, Stem, rep1",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT27",
+      "cell type": "stem state trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635695",
+     "title": "CT27, Stem, rep2",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT27",
+      "cell type": "stem state trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635696",
+     "title": "CT27, Stem, rep3",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT27",
+      "cell type": "stem state trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635697",
+     "title": "CT27, EVT, rep1",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT27",
+      "cell type": "extravillous trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635698",
+     "title": "CT27, EVT, rep2",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT27",
+      "cell type": "extravillous trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635699",
+     "title": "CT27, EVT, rep3",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT27",
+      "cell type": "extravillous trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635700",
+     "title": "CT29, Stem, rep1",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT29",
+      "cell type": "stem state trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635701",
+     "title": "CT29, Stem, rep2",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT29",
+      "cell type": "stem state trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635702",
+     "title": "CT29, Stem, rep3",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT29",
+      "cell type": "stem state trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635703",
+     "title": "CT29, EVT, rep1",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT29",
+      "cell type": "extravillous trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635704",
+     "title": "CT29, EVT, rep2",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT29",
+      "cell type": "extravillous trophoblast cell"
+     }
+    },
+    {
+     "gsm": "GSM7635705",
+     "title": "CT29, EVT, rep3",
+     "source": "human trophoblast stem cells",
+     "strategy": "Hi-C",
+     "organism": [
+      "Homo sapiens"
+     ],
+     "instrument": "Illumina NovaSeq 6000",
+     "characteristics": {
+      "tissue": "human trophoblast stem cells",
+      "cell line": "CT29",
+      "cell type": "extravillous trophoblast cell"
+     }
+    }
+   ]
+  },
+  {
+   "accession": "GSE42207",
+   "title": "Rodent trophoblast epigenome",
+   "organism": [
+    "Mus musculus",
+    "Rattus norvegicus"
+   ],
+   "pubmed": [
+    "23396136"
+   ],
+   "relations": [
+    "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA179294",
+    "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP017140"
+   ],
+   "n_samples": 26,
+   "design": "We profiled 5 histone modifications (+ chromatin input) using ChIP-Seq, and digital expression profiles (3' RNA-Seq) for trophoblast stem cells derived from rat and mouse. Furthermore, for mouse, we profiled key trophoblast stem cell factors Elf5, Cdx2, and Eomes. We found that enhancer regions (defined as distal regions of H3K27ac/H3K4me1 enrichment) were enriched for species-specific endogenous retroviral elements.",
+   "series_files": [
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE42nnn/GSE42207/suppl/GSE42207_RAW.tar"
+   ],
+   "samples": [
+    {
+     "gsm": "GSM1035380",
+     "title": "mouse_ts_h3k27ac",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina Genome Analyzer IIx",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K27ac (Abcam, ab4729, lot 730178)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035381",
+     "title": "mouse_ts_h3k27ac (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K27ac (Abcam, ab4729, lot 730178)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035382",
+     "title": "mouse_ts_h3k4me3",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina Genome Analyzer IIx",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K4me3 (ActiveMotif, 39159, lot 1609004)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035383",
+     "title": "mouse_ts_h3k9me3",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K9me3 (Abcam, ab8898, lot GR110001)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035384",
+     "title": "mouse_ts_h3k9me3 (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K9me3 (Abcam, ab8898, lot GR110001)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035385",
+     "title": "mouse_ts_h3k4me1",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina Genome Analyzer IIx",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K4me1 (Abcam, ab8895, lot 962583)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035386",
+     "title": "mouse_ts_h3k27me3",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K27me3 (ActiveMotif, 39535, lot 33310009)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035387",
+     "title": "mouse_ts_h3k27me3 (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "H3K27me3 (ActiveMotif, 39535, lot 33310009)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035388",
+     "title": "mouse_ts_eomes",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "Eomes (Abcam, ab23345-100, lot 798757)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035389",
+     "title": "mouse_ts_eomes (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "Eomes (Abcam, ab23345-100, lot 798757)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035390",
+     "title": "mouse_ts_elf5",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "Elf5 (Santa Cruz, sc-9645x, lot D2109)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035391",
+     "title": "mouse_ts_elf5 (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "Elf5 (Santa Cruz, sc-9645x, lot D2109)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035392",
+     "title": "mouse_ts_cdx2",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "Cdx2 (Bethyl Labs, A300-691-A, lot A300-691-A1)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035393",
+     "title": "mouse_ts_input",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina Genome Analyzer IIx",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "None",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035394",
+     "title": "mouse_ts_input (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "129/Sv",
+      "chip antibody": "None",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035395",
+     "title": "rat_ts_h3k27ac",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "H3K27ac (Abcam, ab4729, lot 730178)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035396",
+     "title": "rat_ts_h3k4me3",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "H3K4me3 (ActiveMotif, 39159, lot 1609004)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035397",
+     "title": "rat_ts_h3k9me3",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "H3K9me3 (Abcam, ab8898, lot GR110001)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035398",
+     "title": "rat_ts_h3k4me1",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "H3K4me1 (Abcam, ab8895, lot 962583)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035399",
+     "title": "rat_ts_h3k4me1 (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "H3K4me1 (Abcam, ab8895, lot 962583)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035400",
+     "title": "rat_ts_h3k27me3",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "H3K27me3 (ActiveMotif, 39535, lot 33310009)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035401",
+     "title": "rat_ts_h3k27me3 (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "H3K27me3 (ActiveMotif, 39535, lot 33310009)",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035402",
+     "title": "rat_ts_input",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "None",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035403",
+     "title": "rat_ts_input (paired-end)",
+     "source": "Trophoblast stem cells",
+     "strategy": "ChIP-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina HiSeq 2000",
+     "characteristics": {
+      "strain": "HSD",
+      "chip antibody": "None",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035404",
+     "title": "mouse_ts_3seq_rep1",
+     "source": "Trophoblast stem cells",
+     "strategy": "RNA-Seq",
+     "organism": [
+      "Mus musculus"
+     ],
+     "instrument": "Illumina Genome Analyzer IIx",
+     "characteristics": {
+      "strain": "129/Sv",
+      "cell type": "Trophoblast stem cells"
+     }
+    },
+    {
+     "gsm": "GSM1035405",
+     "title": "rat_ts_3seq_rep1",
+     "source": "Trophoblast stem cells",
+     "strategy": "RNA-Seq",
+     "organism": [
+      "Rattus norvegicus"
+     ],
+     "instrument": "Illumina Genome Analyzer IIx",
+     "characteristics": {
+      "strain": "HSD",
+      "cell type": "Trophoblast stem cells"
+     }
+    }
+   ]
+  }
+ ],
+ "search_human": {
+  "term": "(trophoblast stem cell[All Fields] OR trophoblast stem cells[All Fields]) AND H3K27ac[All Fields] AND \"Homo sapiens\"[Organism] AND gse[ETYP]",
+  "count": 30,
+  "warnings": {},
+  "query_as_run": "(trophoblast stem cell[All Fields] OR trophoblast stem cells[All Fields]) AND H3K27ac[All Fields] AND \"Homo sapiens\"[Organism] AND gse[ETYP]",
+  "records": [
+   {
+    "accession": "GSE125553",
+    "title": "Principles of Signalling Pathway Modulation for Enhancing Human Na\u00efve Pluripotency Induction [ChIP-seq]",
+    "pdat": "2021/03/25",
+    "n_samples": 53,
+    "pubmedids": [
+     "33915080"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED"
+   },
+   {
+    "accession": "GSE165970",
+    "title": "MSX2 safeguards syncytiotrophoblast fate of human TSCs",
+    "pdat": "2021/08/28",
+    "n_samples": 44,
+    "pubmedids": [
+     "34507999"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+    "suppfile": "BED, BW, TXT"
+   },
+   {
+    "accession": "GSE200759",
+    "title": "Regulation of human trophoblast gene expression by endogenous retroviruses [ChIP-seq]",
+    "pdat": "2022/04/15",
+    "n_samples": 4,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BW"
+   },
+   {
+    "accession": "GSE200761",
+    "title": "Regulation of human trophoblast gene expression by endogenous retroviruses [CUT&TAG]",
+    "pdat": "2022/04/15",
+    "n_samples": 19,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BW"
+   },
+   {
+    "accession": "GSE200763",
+    "title": "Regulation of human trophoblast gene expression by endogenous retroviruses",
+    "pdat": "2022/04/15",
+    "n_samples": 35,
+    "pubmedids": [
+     "37012406"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BW"
+   },
+   {
+    "accession": "GSE204722",
+    "title": "Global Epigenome and Transcriptome Maps of Human Trophoblast Cell Lineage Development",
+    "pdat": "2023/06/14",
+    "n_samples": 67,
+    "pubmedids": [],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing; Other",
+    "suppfile": "HIC, NARROWPEAK, TSV"
+   },
+   {
+    "accession": "GSE208361",
+    "title": "Unraveling the role of human TSC-specific TFs [ChIP-Seq]",
+    "pdat": "2023/03/22",
+    "n_samples": 15,
+    "pubmedids": [
+     "36951126",
+     "38346993"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "TXT"
+   },
+   {
+    "accession": "GSE208539",
+    "title": "Unraveling the role of human TSC-specific TFs",
+    "pdat": "2023/03/22",
+    "n_samples": 29,
+    "pubmedids": [
+     "36951126",
+     "38346993"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": ""
+   },
+   {
+    "accession": "GSE209536",
+    "title": "Regulation of endogenous retrovirus-derived regulatory elements by GATA2/3 and MSX2 in human trophoblast stem cells (RNA-seq)",
+    "pdat": "2023/01/01",
+    "n_samples": 4,
+    "pubmedids": [
+     "36806146"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing",
+    "suppfile": "TXT"
+   },
+   {
+    "accession": "GSE209540",
+    "title": "Regulation of endogenous retrovirus-derived regulatory elements by GATA2/3 and MSX2 in human trophoblast stem cells (ChIP-seq)",
+    "pdat": "2023/01/01",
+    "n_samples": 6,
+    "pubmedids": [
+     "36806146"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED"
+   },
+   {
+    "accession": "GSE209541",
+    "title": "Regulation of endogenous retrovirus-derived regulatory elements by GATA2/3 and MSX2 in human trophoblast stem cells",
+    "pdat": "2023/01/01",
+    "n_samples": 10,
+    "pubmedids": [
+     "36806146"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, TXT"
+   },
+   {
+    "accession": "GSE209975",
+    "title": "Endogenous retrovirus MER50-derived enhancers confer the transcriptional regulation of human trophoblast syncytialization [ChIP-Seq]",
+    "pdat": "2023/02/03",
+    "n_samples": 9,
+    "pubmedids": [
+     "36864754"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED"
+   },
+   {
+    "accession": "GSE209976",
+    "title": "Endogenous retrovirus MER50-derived enhancers confer the transcriptional regulation of human trophoblast syncytialization [RNA-Seq]",
+    "pdat": "2023/02/03",
+    "n_samples": 15,
+    "pubmedids": [
+     "36864754"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing",
+    "suppfile": "TXT"
+   },
+   {
+    "accession": "GSE209977",
+    "title": "Endogenous retrovirus MER50-derived enhancers confer the transcriptional regulation of human trophoblast syncytialization",
+    "pdat": "2023/02/03",
+    "n_samples": 24,
+    "pubmedids": [
+     "36864754"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, TXT"
+   },
+   {
+    "accession": "GSE212265",
+    "title": "Defining key transcriptional regulators of extravillous trophoblast differentiation [ChIP-seq]",
+    "pdat": "2024/01/16",
+    "n_samples": 46,
+    "pubmedids": [
+     "38346993",
+     "40705926"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "TXT"
+   },
+   {
+    "accession": "GSE212267",
+    "title": "Defining key transcriptional regulators of extravillous trophoblast differentiation",
+    "pdat": "2024/01/16",
+    "n_samples": 80,
+    "pubmedids": [
+     "38346993"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": ""
+   },
+   {
+    "accession": "GSE235270",
+    "title": "Global Epigenome and Transcriptome Maps of Human Trophoblast Cell Lineage Development [Placenta_ChIP]",
+    "pdat": "2023/06/20",
+    "n_samples": 5,
+    "pubmedids": [
+     "37563143"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "NARROWPEAK"
+   },
+   {
+    "accession": "GSE236794",
+    "title": "Specificity protein 6 governs human cytotrophoblast fate decisions and trophoblast stem cell establishment by targeting MSX2 regulatory elements [ChIP-seq]",
+    "pdat": "2024/03/11",
+    "n_samples": 20,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BIGWIG, BROADPEAK, BW"
+   },
+   {
+    "accession": "GSE236795",
+    "title": "Specificity protein 6 governs human cytotrophoblast fate decisions and trophoblast stem cell establishment by targeting MSX2 regulatory elements [RNA-seq]",
+    "pdat": "2024/03/11",
+    "n_samples": 22,
+    "pubmedids": [],
+    "gdstype": "Expression profiling by high throughput sequencing",
+    "suppfile": "CSV"
+   },
+   {
+    "accession": "GSE236796",
+    "title": "SP6 controls human cytotrophoblast fate decisions and trophoblast stem cell establishment by targeting MSX2 regulatory elements",
+    "pdat": "2024/03/11",
+    "n_samples": 42,
+    "pubmedids": [
+     "38582082"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BIGWIG, BROADPEAK, BW"
+   },
+   {
+    "accession": "GSE243059",
+    "title": "Dynamic and distinct histone modifications facilitate human trophoblast lineage specification",
+    "pdat": "2024/02/28",
+    "n_samples": 22,
+    "pubmedids": [
+     "38402275"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "WIG"
+   },
+   {
+    "accession": "GSE246291",
+    "title": "histone H3K27 acetylation for syncytialization of human placental trophoblast stem cells",
+    "pdat": "2024/08/02",
+    "n_samples": 5,
+    "pubmedids": [
+     "39084220"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE266533",
+    "title": "Integrated multi-omic analysis of GATA2 and GATA3 unveil their master regulatory roles on the trophoblast fate [CUT&Tag]",
+    "pdat": "2026/09/01",
+    "n_samples": 18,
+    "pubmedids": [],
+    "gdstype": "Other",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE266537",
+    "title": "Integrated multi-omic analysis of GATA2 and GATA3 unveil their master regulatory roles on the trophoblast fate.",
+    "pdat": "2026/09/01",
+    "n_samples": 32,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing; Other; Expression profiling by high throughput sequencing",
+    "suppfile": "BW, MTX, TSV, TXT"
+   },
+   {
+    "accession": "GSE272428",
+    "title": "SWI/SNF complex ATPase activity supports normal syncytiotrophoblast differentiation and shields from EVT differentiation [ChIP-seq]",
+    "pdat": "2025/12/04",
+    "n_samples": 92,
+    "pubmedids": [
+     "41123510"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW, NARROWPEAK"
+   },
+   {
+    "accession": "GSE275737",
+    "title": "METTL3-dependent m6A RNA methylation represses transposable elements derived enhancers to suppress na\u00efve pluripotency in human pluripotent stem cells [ChIP-Seq]",
+    "pdat": "2025/04/16",
+    "n_samples": 21,
+    "pubmedids": [
+     "40298111"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE275738",
+    "title": "METTL3-dependent m6A RNA methylation represses transposable elements derived enhancers to suppress na\u00efve pluripotency in human pluripotent stem cells",
+    "pdat": "2025/04/16",
+    "n_samples": 72,
+    "pubmedids": [
+     "40298111"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE277759",
+    "title": "Tumor suppresson protein p53 governs human trophoblast lineage development II",
+    "pdat": "2025/09/22",
+    "n_samples": 24,
+    "pubmedids": [
+     "40971294"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE278374",
+    "title": "PPARG-centric transcriptional re-wiring during differentiation of human trophoblast stem cells into extravillous trophoblasts [ChIP-seq]",
+    "pdat": "2025/06/24",
+    "n_samples": 44,
+    "pubmedids": [
+     "40705926"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE280039",
+    "title": "METTL3 safeguards cell identity and epigenome of human trophoblast stem cells",
+    "pdat": "2025/11/11",
+    "n_samples": 78,
+    "pubmedids": [
+     "41402305"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing; Methylation profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+    "suppfile": "BW, TXT"
+   }
+  ]
+ },
+ "search_mouse": {
+  "term": "(trophoblast stem cell[All Fields] OR trophoblast stem cells[All Fields]) AND H3K27ac[All Fields] AND \"Mus musculus\"[Organism] AND gse[ETYP]",
+  "count": 29,
+  "warnings": {},
+  "query_as_run": "(trophoblast stem cell[All Fields] OR trophoblast stem cells[All Fields]) AND H3K27ac[All Fields] AND \"Mus musculus\"[Organism] AND gse[ETYP]",
+  "records": [
+   {
+    "accession": "GSE104695",
+    "title": "Esrrb plays an important role in maintaining self-renewal of trophoblast stem cells (TSCs) and reprogramming somatic cells to induced TSCs [ChIP-Seq]",
+    "pdat": "2019/10/06",
+    "n_samples": 7,
+    "pubmedids": [
+     "30299501"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE104696",
+    "title": "Esrrb plays an important role in maintaining self-renewal of trophoblast stem cells (TSCs) and reprogramming somatic cells to induced TSCs",
+    "pdat": "2019/10/06",
+    "n_samples": 13,
+    "pubmedids": [
+     "30299501"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW, TXT"
+   },
+   {
+    "accession": "GSE109250",
+    "title": "Inter-chromosomal enhancer-promoter interaction critical for the appropriate level of Tead4 gene expression at the blastocyst stage [ChIP-Seq]",
+    "pdat": "2019/10/22",
+    "n_samples": 16,
+    "pubmedids": [
+     "31777916"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "TSV, TXT"
+   },
+   {
+    "accession": "GSE109252",
+    "title": "Inter-chromosomal enhancer-promoter interaction critical for the appropriate level of Tead4 gene expression at the blastocyst stage",
+    "pdat": "2019/10/21",
+    "n_samples": 38,
+    "pubmedids": [
+     "31777916"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing; Other; Expression profiling by high throughput sequencing",
+    "suppfile": "TSV, TXT"
+   },
+   {
+    "accession": "GSE110950",
+    "title": "Super-enhancer-guided decoding of gene regulatory networks in trophoblast stem cells",
+    "pdat": "2019/09/25",
+    "n_samples": 100,
+    "pubmedids": [
+     "31628347"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "TXT"
+   },
+   {
+    "accession": "GSE122854",
+    "title": "Functional evaluation of transposable elements as transcriptional enhancers in mouse embryonic and trophoblast stem cells [RNA-seq]",
+    "pdat": "2018/12/18",
+    "n_samples": 9,
+    "pubmedids": [
+     "31012843"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing",
+    "suppfile": "TXT"
+   },
+   {
+    "accession": "GSE122855",
+    "title": "Functional evaluation of transposable elements as transcriptional enhancers in mouse embryonic and trophoblast stem cells [ChIP-seq]",
+    "pdat": "2018/12/18",
+    "n_samples": 4,
+    "pubmedids": [
+     "31012843"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE122856",
+    "title": "Functional evaluation of transposable elements as transcriptional enhancers in mouse embryonic and trophoblast stem cells",
+    "pdat": "2018/12/18",
+    "n_samples": 13,
+    "pubmedids": [
+     "31012843"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE171127",
+    "title": "Comparative parallel meta-analysis of cells undergoing reprogramming to pluripotency and trophectoderm states",
+    "pdat": "2022/04/28",
+    "n_samples": 184,
+    "pubmedids": [
+     "35715410"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing; Methylation profiling by high throughput sequencing; Expression profiling by high throughput sequencing; Genome variation profiling by high throughput sequencing",
+    "suppfile": "BETA, BIGWIG, MTX, TSV, TXT"
+   },
+   {
+    "accession": "GSE171554",
+    "title": "Simultaneous profiling of multiple chromatin proteins in the same cells",
+    "pdat": "2021/09/06",
+    "n_samples": 21,
+    "pubmedids": [
+     "34637755",
+     "35098158"
+    ],
+    "gdstype": "Other",
+    "suppfile": "BEDGRAPH, TXT"
+   },
+   {
+    "accession": "GSE193085",
+    "title": "Modulation of HDAC activity directly reprogramme embryonic stem cell to trophoblast stem cell [ChIP-Seq]",
+    "pdat": "2024/03/18",
+    "n_samples": 11,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW"
+   },
+   {
+    "accession": "GSE193087",
+    "title": "Modulation of HDAC activity directly reprogramme embryonic stem cell to trophoblast stem cell",
+    "pdat": "2024/03/18",
+    "n_samples": 42,
+    "pubmedids": [],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": ""
+   },
+   {
+    "accession": "GSE199024",
+    "title": "The Fgf/Erf/NCoR1/2 repressive axis controls trophoblast cell fate",
+    "pdat": "2023/04/26",
+    "n_samples": 248,
+    "pubmedids": [
+     "37137875"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "CSV, TXT"
+   },
+   {
+    "accession": "GSE200761",
+    "title": "Regulation of human trophoblast gene expression by endogenous retroviruses [CUT&TAG]",
+    "pdat": "2022/04/15",
+    "n_samples": 19,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BW"
+   },
+   {
+    "accession": "GSE200763",
+    "title": "Regulation of human trophoblast gene expression by endogenous retroviruses",
+    "pdat": "2022/04/15",
+    "n_samples": 35,
+    "pubmedids": [
+     "37012406"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BW"
+   },
+   {
+    "accession": "GSE207053",
+    "title": "Klf5 regulates trophoblast stem cell pluripotency as a transcription activator via H3K27ac dependent chromatin accessibility",
+    "pdat": "2022/09/27",
+    "n_samples": 22,
+    "pubmedids": [
+     "37533201"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW, TXT"
+   },
+   {
+    "accession": "GSE212994",
+    "title": "Systematic mapping of 3D enhancer interactions reveals lineage specific regulatory networks during early mouse developmental decisions [ChIP-Seq]",
+    "pdat": "2023/08/21",
+    "n_samples": 15,
+    "pubmedids": [
+     "37577543",
+     "39729987"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BW"
+   },
+   {
+    "accession": "GSE212995",
+    "title": "Systematic mapping of 3D enhancer interactions reveals lineage specific regulatory networks during early mouse developmental decisions [Hi-C]",
+    "pdat": "2023/08/21",
+    "n_samples": 4,
+    "pubmedids": [
+     "37577543",
+     "39729987"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BEDGRAPH, TXT"
+   },
+   {
+    "accession": "GSE213644",
+    "title": "Systematic mapping of 3D enhancer interactions reveals lineage specific regulatory networks during early mouse developmental decisions [HiChIP]",
+    "pdat": "2023/08/21",
+    "n_samples": 6,
+    "pubmedids": [
+     "37577543",
+     "39729987"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BEDPE"
+   },
+   {
+    "accession": "GSE213645",
+    "title": "Systematic mapping of 3D enhancer interactions reveals lineage specific regulatory networks during early mouse developmental decisions",
+    "pdat": "2023/08/21",
+    "n_samples": 75,
+    "pubmedids": [
+     "37577543",
+     "39729987"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing; Other",
+    "suppfile": "BED, BW"
+   },
+   {
+    "accession": "GSE252457",
+    "title": "Interpretable deep learning reveals the sequence rules of Hippo signaling (ChIP-Seq)",
+    "pdat": "2025/01/31",
+    "n_samples": 47,
+    "pubmedids": [
+     "40174587"
+    ],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BW, NARROWPEAK"
+   },
+   {
+    "accession": "GSE252463",
+    "title": "Interpreting regulatory mechanisms of Hippo signaling through a deep learning sequence model",
+    "pdat": "2025/01/31",
+    "n_samples": 59,
+    "pubmedids": [
+     "40174587"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": ""
+   },
+   {
+    "accession": "GSE316712",
+    "title": "IAP retrotransposons contribute to the transcriptional diversity of the murine placenta [Cut & Tag]",
+    "pdat": "2026/02/04",
+    "n_samples": 56,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED"
+   },
+   {
+    "accession": "GSE316744",
+    "title": "IAP retrotransposons contribute to the transcriptional diversity of the murine placenta",
+    "pdat": "2026/01/27",
+    "n_samples": 77,
+    "pubmedids": [],
+    "gdstype": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+    "suppfile": "BED"
+   },
+   {
+    "accession": "GSE39406",
+    "title": "Site-specific silencing of regulatory elements as a mechanism of X-inactivation",
+    "pdat": "2012/11/21",
+    "n_samples": 17,
+    "pubmedids": [
+     "23178118"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, TXT, WIG"
+   },
+   {
+    "accession": "GSE42207",
+    "title": "Rodent trophoblast epigenome",
+    "pdat": "2012/12/04",
+    "n_samples": 26,
+    "pubmedids": [
+     "23396136"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, TXT"
+   },
+   {
+    "accession": "GSE50561",
+    "title": "Trophoblast giant cell underrepresentation (sequencing)",
+    "pdat": "2014/05/29",
+    "n_samples": 18,
+    "pubmedids": [
+     "24785991"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, TXT"
+   },
+   {
+    "accession": "GSE50585",
+    "title": "Trophoblast giant cell underrepresentation",
+    "pdat": "2014/05/29",
+    "n_samples": 41,
+    "pubmedids": [
+     "24785991"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by genome tiling array; Genome variation profiling by genome tiling array",
+    "suppfile": "PAIR, TXT"
+   },
+   {
+    "accession": "GSE98124",
+    "title": "Direct Induction of the Three Pre-Implantation Blastocyst Cell Types from Fibroblasts",
+    "pdat": "2019/04/17",
+    "n_samples": 63,
+    "pubmedids": [
+     "31031139"
+    ],
+    "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+    "suppfile": "BED, BIGBED, BIGWIG, TXT"
+   }
+  ]
+ }
+}

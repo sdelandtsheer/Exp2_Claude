@@ -1,0 +1,23 @@
+                                                         variant     N    H     M  both  expected      OR    lo95    hi95   p_two  excess_per_1000
+0                          baseline (independent implementation)  9678  664  1966   254  216.6699  1.6157  1.2893  2.0220  0.0000           3.8572
+1  adjacent same-name same-strand fragments within 100 bp merged  9694  666  1972   257  218.7026  1.6437  1.3104  2.0590  0.0000           3.9506
+2                   modal protein-coding transcript start as TSS  9721  673  1994   257  221.9005  1.5684  1.2513  1.9632  0.0001           3.6107
+3                  marks called by at least 50% interval overlap  9678  664  1966   254  216.6699  1.6157  1.2893  2.0220  0.0000           3.8572
+4                         H3K27ac peaks wider than 10 kb removed  9678  506  1218   102   92.2665  1.2353  0.9168  1.6548  0.1691           1.0057
+5         gene pairs with another coding TSS within 2 kb removed  8399  599  1756   242  203.4196  1.7304  1.3642  2.1924  0.0000           4.5934
+{'enumeration': {'degenerate': {'observed': 0, 'support': [0, 0], 'max_tail_difference': 0.0, 'OR_enumerated': None, 'OR_model': None, 'OR_difference': None}, 'rare': {'observed': 1, 'support': [0, 3], 'max_tail_difference': 1.1102230246251565e-16, 'OR_enumerated': 2.6305342250377253, 'OR_model': 2.6305342250377253, 'OR_difference': 0.0}, 'noncentral': {'observed': 9, 'support': [0, 10], 'max_tail_difference': 1.1102230246251565e-16, 'OR_enumerated': 17.22563399683411, 'OR_model': 17.225633996834148, 'OR_difference': 3.907985046680551e-14}, 'central': {'observed': 3, 'support': [0, 7], 'max_tail_difference': 1.1102230246251565e-16, 'OR_enumerated': 0.6116358394813112, 'OR_model': 0.6116358394813107, 'OR_difference': 4.440892098500626e-16}}, 'h_fragments': {'independent': 119873, 'core': 119873, 'identical': True, 'rmsk_rows': 5006091, 'erv_class_rows': 317347, 'erv_ge100': 271937, 'assigned': 119873, 'within_50kb': 83606, 'active': 2644, 'ac_peaks_dropped': 0}, 'h_audit_100': {'records': 100, 'agree': 100, 'strands': {'+': 54, '-': 46}}, 'm_fragments': {'independent': 185250, 'core': 185250, 'identical': True, 'rmsk_rows': 4670747, 'erv_class_rows': 450674, 'erv_ge100': 361394, 'assigned': 185250, 'within_50kb': 138176, 'active': 9109, 'ac_peaks_dropped': 0}, 'm_audit_100': {'records': 100, 'agree': 100, 'strands': {'+': 52, '-': 48}}, 'benchmark': {'rows': 12, 'ZFP42': True, 'in_unambiguous_pairs': 12, 'in_primary_cohort': 11, 'jointly_marked_in_primary': 7, 'symbols': ['BCAT1', 'HIGD1A', 'IGSF23', 'KCTD14', 'KRCC1', 'LY6E', 'MYOF', 'SLC44A3', 'SRGAP1', 'THRSP', 'TRIM27', 'ZFP42']}}
+{'independent_rows': 9678, 'core_rows': 9678, 'identical': True, 'sum_over_strata_expected': 216.66988936103493, 'sum_over_strata_both': 254, 'difference_expected': 2.842170943040401e-14, 'difference_p_enrich': 1.3332298589782687e-18, 'difference_OR': 1.3724577030416185e-12, 'difference_lo': 4.440892098500626e-16, 'difference_hi': 3.672617765460018e-13, 'difference_power': 0.0}
+         level                                                      step  gene_pairs
+0   gene pairs                                     BioMart ortholog rows       78918
+1   gene pairs                           one-to-one ortholog identifiers       16496
+2   gene pairs         joined expression rows (source multiplicity kept)       15341
+3   gene pairs                                  unambiguous joined pairs       15288
+4   gene pairs  both genes autosomal protein-coding in GENCODE v38 / M25       14740
+5   gene pairs      human gene has an eligible ERV fragment within 50 kb       10416
+6   gene pairs      mouse gene has an eligible ERV fragment within 50 kb       12133
+7   gene pairs                    two-sided opportunity cohort (primary)        9678
+8   gene pairs                   jointly marked (primary observed count)         254
+9   gene pairs                      matched near control in both species        9176
+10  gene pairs                   callable on both additional ChIP tracks        9669
+11  gene pairs    non-overlapping 50 kb windows (deterministic thinning)        5843
+12  gene pairs                           two-sided short-gap eligibility         158

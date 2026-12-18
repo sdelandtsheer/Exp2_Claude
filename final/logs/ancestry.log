@@ -1,0 +1,53 @@
+h close rheMac10 {'P': 57586, 'U': 23939, 'E': 1186, 'D': 895}
+h deep calJac4 {'U': 41151, 'P': 38932, 'D': 1767, 'E': 1756}
+h other mm10 {'U': 80426, 'P': 2279, 'D': 579, 'E': 322}
+h out canFam3 {'U': 72530, 'P': 7601, 'E': 2411, 'D': 1064}
+m close rn6 {'U': 84790, 'P': 44162, 'E': 4927, 'D': 4297}
+m deep speTri2 {'U': 133764, 'P': 2720, 'E': 1011, 'D': 681}
+m other hg38 {'U': 133890, 'P': 2534, 'E': 1075, 'D': 677}
+m out canFam3 {'U': 135750, 'P': 1437, 'E': 592, 'D': 397}
+                                           0       7       8       9       16      17
+species                                     h       h       h       m       m       m
+by                                        all  marked  marked     all  marked  marked
+group                                     all       0       1     all       0       1
+fragments                               83606   81689    1917  138176  130901    7275
+close_P                                 57586   56181    1405   44162   41404    2758
+close_E                                  1186    1156      30    4927    4522     405
+close_D                                   895     880      15    4297    3996     301
+close_U                                 23939   23472     467   84790   80979    3811
+deep_P                                  38932   37956     976    2720    2583     137
+deep_E                                   1756    1707      49    1011     967      44
+deep_D                                   1767    1725      42     681     640      41
+deep_U                                  41151   40301     850  133764  126711    7053
+other_P                                  2279    2236      43    2534    2408     126
+other_E                                   322     316       6    1075    1033      42
+other_D                                   579     565      14     677     625      52
+other_U                                 80426   78572    1854  133890  126835    7055
+out_P                                    7601    7482     119    1437    1368      69
+out_E                                    2411    2347      64     592     557      35
+out_D                                    1064    1038      26     397     377      20
+out_U                                   72530   70822    1708  135750  128599    7151
+gain1_post_split_gain                     613     599      14     793     756      37
+gain1_pre_split_presence                 8615    8470     145    3128    2972     156
+gain1_unresolved                        74378   72620    1758  134255  127173    7082
+gain2_post_split_gain                     237     235       2     296     286      10
+gain2_pre_split_presence                10484   10292     192    3696    3514     182
+gain2_unresolved                        72885   71162    1723  134184  127101    7083
+gain5_post_split_gain                       0       0       0       0       0       0
+gain5_pre_split_presence                11097   10891     206    4487    4268     219
+gain5_unresolved                        72509   70798    1711  133689  126633    7056
+precise_loss_costly_post_split_gain       730     715      15    1261    1207      54
+precise_loss_costly_pre_split_presence   8612    8467     145    3076    2923     153
+precise_loss_costly_unresolved          74264   72507    1757  133839  126771    7068
+shared_evidence                          4353    4271      82    5489    5196     293
+reciprocal_among_other_P                 2238    2195      43    2470    2346     124
+                                       tier  h_fragments  m_fragments     N      H       M   both  expected      OR    lo95   hi95   p_two  power_OR2  excess_per_1000                         note
+0                    all eligible fragments      83606.0     138176.0  9678  664.0  1966.0  254.0  216.6699  1.6157  1.2893  2.022  0.0000     1.0000           3.8572                             
+1          shared-ancestry evidence removed      79253.0     132687.0  9462  631.0  1882.0  237.0  200.1316  1.6264  1.2941  2.041  0.0000     1.0000           3.8965                             
+2             shared-ancestry evidence only       4353.0       5489.0  1833   48.0   129.0    7.0    6.1977  1.2286  0.3866  3.534  0.8542     0.2462           0.4377  low-information sensitivity
+3  callable empty site in the other lineage        322.0       1075.0    45    1.0     5.0    0.0    0.0000     NaN     NaN    NaN  1.0000        NaN           0.0000  low-information sensitivity
+4                    post-split gain, gain1        613.0        793.0    52    1.0     3.0    0.0    0.0000     NaN     NaN    NaN  1.0000        NaN           0.0000  low-information sensitivity
+5                    post-split gain, gain2        237.0        296.0     9    0.0     0.0    0.0    0.0000     NaN     NaN    NaN  1.0000        NaN           0.0000  low-information sensitivity
+6                    post-split gain, gain5          NaN          NaN     0    NaN     NaN    NaN       NaN     NaN     NaN    NaN     NaN        NaN              NaN   no two-sided opportunities
+7      post-split gain, precise_loss_costly        730.0       1261.0    94    1.0     6.0    0.0    0.0000     NaN     NaN    NaN  1.0000        NaN           0.0000  low-information sensitivity
+{'joint_pairs': 254, 'same_sequence': 35, 'categories': {'gain1': {'unresolved': 219, 'same ancestral sequence': 35}, 'gain2': {'unresolved': 219, 'same ancestral sequence': 35}, 'gain5': {'unresolved': 219, 'same ancestral sequence': 35}, 'precise_loss_costly': {'unresolved': 219, 'same ancestral sequence': 35}}, 'targets': {'h': {'close': 'rheMac10', 'deep': 'calJac4', 'other': 'mm10', 'out': 'canFam3'}, 'm': {'close': 'rn6', 'deep': 'speTri2', 'other': 'hg38', 'out': 'canFam3'}}, 'fragments': {'h': 83606, 'm': 138176}}

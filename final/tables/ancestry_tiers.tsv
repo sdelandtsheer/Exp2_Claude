@@ -1,0 +1,9 @@
+tier	h_fragments	m_fragments	N	H	M	both	expected	OR	lo95	hi95	p_two	power_OR2	excess_per_1000	note
+all eligible fragments	83606.0	138176.0	9678	664.0	1966.0	254.0	216.66988936103493	1.6157269316183414	1.2893164839244466	2.0219813203134556	2.6223021198664338e-05	0.9999790235771051	3.8572133332263907	
+shared-ancestry evidence removed	79253.0	132687.0	9462	631.0	1882.0	237.0	200.13157369941746	1.6263712452594792	1.2940708363287832	2.0410198053835127	2.5854879050754104e-05	0.9999735168163814	3.8964728704906544	
+shared-ancestry evidence only	4353.0	5489.0	1833	48.0	129.0	7.0	6.197726161964967	1.2286460133953785	0.3865856593454583	3.5340249580410275	0.8542468273250774	0.24624333228809098	0.4376834904719224	low-information sensitivity
+callable empty site in the other lineage	322.0	1075.0	45	1.0	5.0	0.0	0.0				1.0		0.0	low-information sensitivity
+post-split gain, gain1	613.0	793.0	52	1.0	3.0	0.0	0.0				1.0		0.0	low-information sensitivity
+post-split gain, gain2	237.0	296.0	9	0.0	0.0	0.0	0.0				1.0		0.0	low-information sensitivity
+post-split gain, gain5			0											no two-sided opportunities
+post-split gain, precise_loss_costly	730.0	1261.0	94	1.0	6.0	0.0	0.0				1.0		0.0	low-information sensitivity

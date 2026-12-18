@@ -17,3 +17,4 @@ runs/*/h_outgroup.tsv
 runs/*/m_outgroup.tsv
 runs/*/h_matches.tsv
 runs/*/m_matches.tsv
+cache_ext/
